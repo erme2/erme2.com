@@ -7,3 +7,5 @@ dist
 Arduino_Di_Giosia_CV_*.docx
 .env
 env
+.taste-skill/
+Claude outputs/

@@ -104,6 +104,11 @@ if (posthogKey) {
       maskAllElementAttributes: false
     },
     loaded: (client) => {
+      const siteTheme = document.documentElement.dataset.siteTheme;
+      if (siteTheme) {
+        client.register({ site_theme: siteTheme });
+      }
+
       client.capture("$pageview", {
         path: currentPath,
         title: document.title

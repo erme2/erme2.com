@@ -1,0 +1,133 @@
+# Shared, factual content for all four Claude alternatives of erme2.com.
+# Sources: CV PDF in public/cv, src/content/portfolio.ts, omango.erme2.com (v0.1.7, Dec 2026).
+
+C = {
+    "name": "Arduino Di Giosia",
+    "role": "Software engineer",
+    "status": "Looking for the next challenge",
+    "location": "Nottingham, UK",
+    "title": "Arduino Di Giosia | Software Engineer, Nottingham",
+    "description": "Arduino Di Giosia is a software engineer in Nottingham with 20+ years of experience, from hands-on code to leading engineering teams. Looking for the next challenge: a role, a collaboration or consulting.",
+    "tagline": "Unconventional, and curious about what comes next, AI included.",
+    "intro": "Twenty years of taking products from proof of concept to production, and building the teams that keep them there, most recently as VP of Engineering at ClickTech. Right now I am building the small projects I never had time to explore, and looking for the next challenge more than the next job title: a new role, a collaboration or a consulting engagement.",
+    "photo_note": "Yes, the photo is sideways. On purpose: the obvious way up is not always the useful one.",
+    "email": "me@erme2.com",
+    "cv": "/cv/arduino-di-giosia.pdf",
+    "github": "https://github.com/erme2",
+    "linkedin": "https://linkedin.com/in/arduinodigiosia",
+    "figures": [
+        ("Long experience", "Twenty years, from freelance code in Italy to running engineering organisations. I have seen most of the ways software breaks, and how to put it back together."),
+        ("Stable and traffic-proof", "I make platforms calm: outages gone, releases routine, systems that hold up when traffic spikes. Reliability is a habit I build into teams, not a one-off fix."),
+        ("Works with anyone", "Engineers, product, finance, founders, executives. Remote teams across time zones or one person at a whiteboard. I adapt to the people, not the other way round."),
+    ],
+    "offers": [
+        {
+            "key": "lead",
+            "title": "A new role",
+            "kicker": "Software engineer, hands-on",
+            "body": "A team or a product with a real problem to solve. I can set technical direction, rebuild delivery and stay hands-on in the code.",
+        },
+        {
+            "key": "fix",
+            "title": "A collaboration",
+            "kicker": "Founders, makers, side projects with ambition",
+            "body": "Building something new and unusual? I like the early, uncertain part: shaping an idea, prototyping fast and getting it to production.",
+        },
+        {
+            "key": "build",
+            "title": "Consulting",
+            "kicker": "Short, focused engagements",
+            "body": "Unstable production, slow releases, payments and subscriptions, legacy PHP to TypeScript, AI-assisted delivery. Diagnosis first, then a plan your team can own.",
+        },
+    ],
+    "roles": [
+        {
+            "title": "VP of Engineering",
+            "company": "ClickTech",
+            "where": "Nottingham, remote",
+            "dates": "Nov 2025 – Aug 2026",
+            "points": [
+                "Acting-CTO scope day to day: one-to-ones, product and finance meetings, ownership of technical decisions.",
+                "Rebuilt engineering into four teams (billing, funnels, hub, devops): 10–12 engineers in four time zones.",
+                "Eliminated production outages within about three weeks, then release regressions through end-to-end testing and training.",
+                "Led the rebuild of a central NestJS payments and subscriptions platform with unified webhooks and a shared client library.",
+                "Scaled products to multi-region across Vercel, Railway and AWS EKS; moved legacy PHP to React and NestJS.",
+                "Introduced PostHog analytics across the estate (~3M events a month) and co-authored the standards for AI-assisted delivery.",
+            ],
+        },
+        {
+            "title": "Engineer III",
+            "company": "AJ Bell",
+            "where": "Manchester, hybrid",
+            "dates": "Mar 2023 – Oct 2025",
+            "points": [
+                "Developed the customer-facing investment platform across frontend and backend services.",
+                "Built and improved REST APIs and third-party integrations, balancing new work with production support.",
+                "Worked in a security- and stability-first regulated environment with rigorous review and change control.",
+            ],
+        },
+        {
+            "title": "Head of Development",
+            "company": "Moreniche",
+            "where": "Nottingham",
+            "dates": "Mar 2017 – Mar 2023",
+            "points": [
+                "Set technical direction for the affiliate interface, REST API platform and tracking servers.",
+                "Led four teams (tracking, shops, devops, design) of 10–15 engineers.",
+                "Scaled tracking from ~1M to 5–10M clicks a week at peak, supporting $2–5M a year in affiliate revenue.",
+            ],
+        },
+    ],
+    "earlier": "Earlier: Lead Developer at Moreniche (2016–17), DVO Media and Twist in Nottingham (2015–16), Head of Development at STI Company (2013–14), Lead Developer at Arte (2010–12), and freelance software development in Italy (2002–12).",
+    "omango": {
+        "name": "Omango",
+        "label": "Native Mac app · experimental · v0.1.7",
+        "body": "AI wrote all of Omango’s code. Omango copies original photos and videos from a Photos or iPhoto library, or straight from an iPhone or camera, to a folder, external disk, network share or Amazon S3 bucket. Files land in dated year/month/day folders that open in Finder without the app, and Omango keeps a record of what it has already copied.",
+        "stack": "SwiftUI · SQLite · Amazon S3",
+        "site": "https://omango.erme2.com",
+        "repo": "https://github.com/erme2/omango",
+    },
+    "projects": [
+        {
+            "name": "Yaup",
+            "label": "AI agent workflow tooling",
+            "body": "One versioned policy and an enforced planning gate for coding agents across repositories: rules, read-only planning, human approval, validation and review.",
+            "stack": "PHP · Git",
+            "href": "https://github.com/erme2/Yaup",
+        },
+        {
+            "name": "Pane",
+            "label": "Laravel data-access control plane",
+            "body": "Authentication, roles, map descriptions and controlled CRUD over an installation’s own database. Each installation represents one organisation.",
+            "stack": "PHP · Laravel · MySQL",
+            "href": "https://github.com/erme2/Pane",
+            "demo": "https://pane.erme2.com",
+        },
+        {
+            "name": "Latte",
+            "label": "React application foundation",
+            "body": "A React and TypeScript foundation with shared authentication and API integration for Pane-powered applications.",
+            "stack": "React · TypeScript",
+            "href": "https://github.com/erme2/Latte",
+        },
+        {
+            "name": "erme2.com",
+            "label": "This website, in the open",
+            "body": "Started as an AI-generated first draft from my CV, then improved through issues, independent review and the Yaup workflow.",
+            "stack": "Astro · PostHog",
+            "href": "https://github.com/erme2/erme2.com",
+        },
+    ],
+    "ai": {
+        "title": "AI-assisted, human-accountable",
+        "body": "I use coding agents such as Codex and Claude Code for bounded tasks, inside a method: small issues, shared rules, read-only planning, human approval, automated validation and independent review. At ClickTech I co-authored the internal standards that made small delivery tasks safely available to product managers. Yaup is the open version of that method, and this site is built with it.",
+        "steps": ["Issue", "Plan", "Approve", "Build", "Validate", "Review", "Ship"],
+    },
+    "skills": [
+        ("Leadership", "Turnarounds, technical direction, hiring, mentoring across time zones, delivery planning, executive communication"),
+        ("Backend", "TypeScript, Node.js, NestJS, REST APIs, payments and subscriptions, PHP (Laravel, Symfony)"),
+        ("Frontend", "React, Vue, TypeScript"),
+        ("Cloud and infra", "AWS (EKS), Vercel, Railway, Docker, Kubernetes, Linux, SQL and NoSQL, CI/CD"),
+        ("AI delivery", "Coding-agent governance: guardrails, templates, review gates, workflow design"),
+    ],
+}

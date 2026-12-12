@@ -1,0 +1,9721 @@
+[
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Regular.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Medium.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-SemiBold.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Bold.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Medium.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-SemiBold.ttf"
+  }
+ },
+ {
+  "command": "text.loadFont",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Bold.ttf"
+  }
+ },
+ {
+  "command": "page.rename",
+  "params": {
+   "id": 1,
+   "name": "erme2.com / blueprint-violet / desktop and mobile"
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": 1,
+   "x": 0,
+   "y": 0,
+   "width": 1440,
+   "height": 4397,
+   "name": "Desktop — home",
+   "props": {
+    "fill": "#f8f5fb",
+    "cornerRadius": 0,
+    "clip": true
+   }
+  },
+  "as": "frame_1440"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 0,
+   "width": 1440,
+   "height": 4397.3,
+   "name": "#top",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb"
+   }
+  },
+  "as": "1440_0"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 0,
+   "width": 1440,
+   "height": 65,
+   "name": "top",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#2a1c40eb",
+    "stroke": "#ffffff26",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_1"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/portrait.png",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 17,
+   "width": 30,
+   "height": 30,
+   "mode": "fill",
+   "name": "image"
+  },
+  "as": "1440_2"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 160,
+   "y": 21.4,
+   "name": "Arduino Di Giosia",
+   "text": "Arduino Di Giosia",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_3"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 812.9,
+   "y": 21.4,
+   "name": "Work with me",
+   "text": "Work with me",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_4"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 932.7,
+   "y": 21.4,
+   "name": "Experience",
+   "text": "Experience",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_5"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1035.9,
+   "y": 21.4,
+   "name": "Projects",
+   "text": "Projects",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_6"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1117.8,
+   "y": 21.4,
+   "name": "Method",
+   "text": "Method",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_7"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1192.7,
+   "y": 21.4,
+   "name": "Contact",
+   "text": "Contact",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_8"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1271.3,
+   "y": 10.4,
+   "width": 48.7,
+   "height": 43.2,
+   "name": "navcv",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "1440_9"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1285.3,
+   "y": 21.4,
+   "name": "CV",
+   "text": "CV",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#2a1c40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_10"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 65,
+   "width": 1440,
+   "height": 1053,
+   "name": "hero",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "1440_11"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-1.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_12"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_12"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_11"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_12"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 1053,
+    "name": "Cutaway of a 60% keyboard: keycaps on switches, bare switches on the plate, and the plate removed to show the circuit board with switch footprints, diodes, the microcontroller and the USB-C port.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 128,
+   "y": 97.5,
+   "width": 9,
+   "height": 9,
+   "name": "marker",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "1440_13"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 137,
+   "y": 92,
+   "name": "Looking for the next challenge",
+   "text": "Looking for the next challenge",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_14"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 140.2,
+   "name": "Arduino Di Giosia",
+   "text": "Arduino Di Giosia",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 90.59,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 95.1,
+    "letterSpacing": -0.91
+   }
+  },
+  "as": "1440_15"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 261.3,
+   "name": "Software engineer. Unconventional,",
+   "text": "Software engineer. Unconventional,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 41.6
+   }
+  },
+  "as": "1440_16"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 302.9,
+   "name": "and curious about what comes next,",
+   "text": "and curious about what comes next,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 41.6
+   }
+  },
+  "as": "1440_17"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 344.5,
+   "name": "AI included.",
+   "text": "AI included.",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 41.6
+   }
+  },
+  "as": "1440_18"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 400.1,
+   "name": "Twenty years of taking products from pro",
+   "text": "Twenty years of taking products from proof of concept to production, and",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_19"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 427.3,
+   "name": "building the teams that keep them there,",
+   "text": "building the teams that keep them there, most recently as VP of",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_20"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 454.5,
+   "name": "Engineering at ClickTech. Right now I am",
+   "text": "Engineering at ClickTech. Right now I am building the small projects I",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_21"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 481.6,
+   "name": "never had time to explore, and looking f",
+   "text": "never had time to explore, and looking for the next challenge more than",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_22"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 508.8,
+   "name": "the next job title: a new role, a collab",
+   "text": "the next job title: a new role, a collaboration or a consulting engagement.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_23"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 557,
+   "width": 108.4,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffd447",
+    "stroke": "#ffd447",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_24"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 140,
+   "y": 574,
+   "name": "Email me",
+   "text": "Email me",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#241638",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_25"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 240.4,
+   "y": 557,
+   "width": 138.4,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_26"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 260.4,
+   "y": 574,
+   "name": "Download CV",
+   "text": "Download CV",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_27"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 390.8,
+   "y": 557,
+   "width": 104.3,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_28"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 410.8,
+   "y": 574,
+   "name": "LinkedIn",
+   "text": "LinkedIn",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_29"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 115.7,
+   "y": 636.4,
+   "width": 158.6,
+   "height": 175.6,
+   "name": "photo",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#00000022",
+      "offset": [
+       0,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff"
+   }
+  },
+  "as": "1440_30"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/portrait.png",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 124.1,
+   "y": 644.8,
+   "width": 140.8,
+   "height": 140.8,
+   "mode": "fill",
+   "name": "Portrait of Arduino Di Giosia, deliberately rotated 90 degrees"
+  },
+  "as": "1440_31"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 360.4,
+   "y": 688.6,
+   "name": "Yes, the photo is",
+   "text": "Yes, the photo is",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "1440_32"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 288,
+   "y": 712.3,
+   "name": "sideways. On purpose: the obvious",
+   "text": "sideways. On purpose: the obvious",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "1440_33"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 288,
+   "y": 736.1,
+   "name": "way up is not always the useful one.",
+   "text": "way up is not always the useful one.",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "1440_34"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-2.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_35"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_35"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_11"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_35"
+    }
+   ],
+   "props": {
+    "x": 712.4,
+    "y": 160.6,
+    "width": 607.6,
+    "height": 551.8,
+    "name": "icon"
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 856.2,
+   "width": 1200,
+   "height": 196.8,
+   "name": "wrap",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_36"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 857.2,
+   "width": 400,
+   "height": 195.8,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff33",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 1,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_37"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 875.2,
+   "name": "Long experience",
+   "text": "Long experience",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 30,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33,
+    "letterSpacing": -0.3
+   }
+  },
+  "as": "1440_38"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 923.2,
+   "name": "Twenty years, from freelance code in Ita",
+   "text": "Twenty years, from freelance code in Italy to running",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_39"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 950.4,
+   "name": "engineering organisations. I have seen m",
+   "text": "engineering organisations. I have seen most of the ways",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_40"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 120,
+   "y": 977.6,
+   "name": "software breaks, and how to put it back ",
+   "text": "software breaks, and how to put it back together.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_41"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 520,
+   "y": 857.2,
+   "width": 400,
+   "height": 195.8,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff33",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 1,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_42"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 540,
+   "y": 875.2,
+   "name": "Stable and traffic-proof",
+   "text": "Stable and traffic-proof",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 30,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33,
+    "letterSpacing": -0.3
+   }
+  },
+  "as": "1440_43"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 540,
+   "y": 923.2,
+   "name": "I make platforms calm: outages gone, rel",
+   "text": "I make platforms calm: outages gone, releases routine,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_44"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 540,
+   "y": 950.4,
+   "name": "systems that hold up when traffic spikes",
+   "text": "systems that hold up when traffic spikes. Reliability is a",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_45"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 540,
+   "y": 977.6,
+   "name": "habit I build into teams, not a one-off ",
+   "text": "habit I build into teams, not a one-off fix.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_46"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 940,
+   "y": 875.2,
+   "name": "Works with anyone",
+   "text": "Works with anyone",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 30,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33,
+    "letterSpacing": -0.3
+   }
+  },
+  "as": "1440_47"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 940,
+   "y": 923.2,
+   "name": "Engineers, product, finance, founders, e",
+   "text": "Engineers, product, finance, founders, executives.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_48"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 940,
+   "y": 950.4,
+   "name": "Remote teams across time zones or one pe",
+   "text": "Remote teams across time zones or one person at a",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_49"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 940,
+   "y": 977.6,
+   "name": "whiteboard. I adapt to the people, not t",
+   "text": "whiteboard. I adapt to the people, not the other way",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_50"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_11"
+   },
+   "x": 940,
+   "y": 1004.8,
+   "name": "round.",
+   "text": "round.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_51"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 1118,
+   "width": 1440,
+   "height": 625,
+   "name": "#work",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb",
+    "clip": true
+   }
+  },
+  "as": "1440_52"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-3.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_53"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_53"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_52"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_53"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 625,
+    "name": "Parts-catalogue exploded view of a V8 cylinder block: the block with both banks, bedplate and bolts below, a liner, gasket and head studs above the banks, front cover with seal, water pump, impeller, pulley and thermostat housing, oil pump and pickup, rear seals and an engine mount, each with a numbered callout.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 120,
+   "y": 96.8,
+   "name": "Three ways we could work together",
+   "text": "Three ways we could work together",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_54"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 120,
+   "y": 179.2,
+   "name": "I am after an interesting problem more t",
+   "text": "I am after an interesting problem more than a title. Any of these can be it.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "1440_55"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 120,
+   "y": 242.6,
+   "width": 386.7,
+   "height": 281.6,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#ffd447ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_56"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 145,
+   "y": 297.6,
+   "name": "A new role",
+   "text": "A new role",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_57"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 145,
+   "y": 334.3,
+   "name": "Software engineer, hands-on",
+   "text": "Software engineer, hands-on",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_58"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 145,
+   "y": 378.5,
+   "name": "A team or a product with a real problem ",
+   "text": "A team or a product with a real problem to",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_59"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 145,
+   "y": 405.6,
+   "name": "solve. I can set technical direction, re",
+   "text": "solve. I can set technical direction, rebuild",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_60"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 145,
+   "y": 432.8,
+   "name": "delivery and stay hands-on in the code.",
+   "text": "delivery and stay hands-on in the code.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_61"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 526.7,
+   "y": 242.6,
+   "width": 386.7,
+   "height": 281.6,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#ff7a59ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_62"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 297.6,
+   "name": "A collaboration",
+   "text": "A collaboration",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_63"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 334.3,
+   "name": "Founders, makers, side projects with",
+   "text": "Founders, makers, side projects with",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_64"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 361.5,
+   "name": "ambition",
+   "text": "ambition",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_65"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 405.6,
+   "name": "Building something new and unusual? I li",
+   "text": "Building something new and unusual? I like",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_66"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 432.8,
+   "name": "the early, uncertain part: shaping an id",
+   "text": "the early, uncertain part: shaping an idea,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_67"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 551.7,
+   "y": 460,
+   "name": "prototyping fast and getting it to produ",
+   "text": "prototyping fast and getting it to production.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_68"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 933.3,
+   "y": 242.6,
+   "width": 386.7,
+   "height": 281.6,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#3a2756ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_69"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 297.6,
+   "name": "Consulting",
+   "text": "Consulting",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_70"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 334.3,
+   "name": "Short, focused engagements",
+   "text": "Short, focused engagements",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_71"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 378.5,
+   "name": "Unstable production, slow releases, paym",
+   "text": "Unstable production, slow releases, payments",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_72"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 405.6,
+   "name": "and subscriptions, legacy PHP to TypeScr",
+   "text": "and subscriptions, legacy PHP to TypeScript,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_73"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 432.8,
+   "name": "AI-assisted delivery. Diagnosis first, t",
+   "text": "AI-assisted delivery. Diagnosis first, then a",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_74"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_52"
+   },
+   "x": 958.3,
+   "y": 460,
+   "name": "plan your team can own.",
+   "text": "plan your team can own.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_75"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 1743,
+   "width": 1440,
+   "height": 567,
+   "name": "#experience",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb"
+   }
+  },
+  "as": "1440_76"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1739,
+   "name": "Experience",
+   "text": "Experience",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_77"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1818.3,
+   "width": 1200,
+   "height": 275.8,
+   "name": "roles",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_78"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1818.3,
+   "width": 1200,
+   "height": 91.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_79"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1835.3,
+   "name": "VP of Engineering",
+   "text": "VP of Engineering",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_80"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1862.6,
+   "name": "ClickTech",
+   "text": "ClickTech",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_81"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 1843.6,
+   "name": "Nov 2025 – Aug 2026",
+   "text": "Nov 2025 – Aug 2026",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_82"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 1867.6,
+   "name": "Nottingham, remote",
+   "text": "Nottingham, remote",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_83"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1286,
+   "y": 1847.6,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_84"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1909.9,
+   "width": 1200,
+   "height": 91.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_85"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1926.9,
+   "name": "Engineer III",
+   "text": "Engineer III",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_86"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 1954.2,
+   "name": "AJ Bell",
+   "text": "AJ Bell",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_87"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 1935.2,
+   "name": "Mar 2023 – Oct 2025",
+   "text": "Mar 2023 – Oct 2025",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_88"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 1959.2,
+   "name": "Manchester, hybrid",
+   "text": "Manchester, hybrid",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_89"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1286,
+   "y": 1939.2,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_90"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2001.5,
+   "width": 1200,
+   "height": 91.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_91"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2018.5,
+   "name": "Head of Development",
+   "text": "Head of Development",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_92"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2045.8,
+   "name": "Moreniche",
+   "text": "Moreniche",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_93"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 2026.8,
+   "name": "Mar 2017 – Mar 2023",
+   "text": "Mar 2017 – Mar 2023",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_94"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1014,
+   "y": 2050.8,
+   "name": "Nottingham",
+   "text": "Nottingham",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_95"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 1286,
+   "y": 2030.8,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_96"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2125.1,
+   "name": "Earlier: Lead Developer at Moreniche (20",
+   "text": "Earlier: Lead Developer at Moreniche (2016–17), DVO Media and Twist in Nottingham (2015–16), Head of",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_97"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2149.1,
+   "name": "Development at STI Company (2013–14), Le",
+   "text": "Development at STI Company (2013–14), Lead Developer at Arte (2010–12), and freelance software",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_98"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 120,
+   "y": 2173.1,
+   "name": "development in Italy (2002–12).",
+   "text": "development in Italy (2002–12).",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "1440_99"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 2309.9,
+   "width": 1440,
+   "height": 805.9,
+   "name": "#projects",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "1440_100"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-4.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_101"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_101"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_100"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_101"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 805.9,
+    "name": "Exploded reflex camera: sensor and rear screen pulled back, battery pulled down, pentaprism glass lifted out of its housing, the 45° mirror and the lens with its focus ring pulled forward along the optical axis.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 96.8,
+   "name": "Things I build when nobody asks",
+   "text": "Things I build when nobody asks",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_102"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 179.2,
+   "name": "Personal projects keep my hands in the c",
+   "text": "Personal projects keep my hands in the code and let me try ideas properly.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "1440_103"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 242.6,
+   "width": 1200,
+   "height": 462.5,
+   "name": "roles",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_104"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 242.6,
+   "width": 1200,
+   "height": 92.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_105"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/omango-mark.png",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 263.2,
+   "width": 28,
+   "height": 25.4,
+   "mode": "fill",
+   "name": "image"
+  },
+  "as": "1440_106"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 158,
+   "y": 259.6,
+   "name": "Omango",
+   "text": "Omango",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_107"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 294.9,
+   "name": "Native Mac app · experimental · v0.1.7",
+   "text": "Native Mac app · experimental · v0.1.7",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_108"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 1286,
+   "y": 272.2,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_109"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 334.9,
+   "width": 1200,
+   "height": 92.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_110"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 351.9,
+   "name": "Yaup",
+   "text": "Yaup",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_111"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 387.2,
+   "name": "AI agent workflow tooling",
+   "text": "AI agent workflow tooling",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_112"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 1286,
+   "y": 364.5,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_113"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 427.2,
+   "width": 1200,
+   "height": 92.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_114"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 444.2,
+   "name": "Pane",
+   "text": "Pane",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_115"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 479.5,
+   "name": "Laravel data-access control plane",
+   "text": "Laravel data-access control plane",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_116"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 1286,
+   "y": 456.8,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_117"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 519.5,
+   "width": 1200,
+   "height": 92.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_118"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 536.5,
+   "name": "Latte",
+   "text": "Latte",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_119"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 571.8,
+   "name": "React application foundation",
+   "text": "React application foundation",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_120"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 1286,
+   "y": 549.1,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_121"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 611.8,
+   "width": 1200,
+   "height": 92.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "1440_122"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 628.8,
+   "name": "erme2.com",
+   "text": "erme2.com",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_123"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 120,
+   "y": 664.1,
+   "name": "This website, in the open",
+   "text": "This website, in the open",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "1440_124"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_100"
+   },
+   "x": 1286,
+   "y": 641.4,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_125"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 3115.8,
+   "width": 1440,
+   "height": 701.6,
+   "name": "#method",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb",
+    "clip": true
+   }
+  },
+  "as": "1440_126"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-5.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_127"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_127"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_126"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_127"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 701.6,
+    "name": "Exploded AI accelerator card: backplate, circuit board with the GPU die, six memory stacks and power stages, heatsink with fins and heat pipes, shroud with two fans, and the I/O bracket.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 96.8,
+   "name": "AI-assisted,",
+   "text": "AI-assisted,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_128"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 151.4,
+   "name": "human-accountable",
+   "text": "human-accountable",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_129"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 233.8,
+   "name": "I use coding agents such as Codex and Cl",
+   "text": "I use coding agents such as Codex and Claude Code for bounded tasks, inside a",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_130"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 261,
+   "name": "method: small issues, shared rules, read",
+   "text": "method: small issues, shared rules, read-only planning, human approval,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_131"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 288.2,
+   "name": "automated validation and independent rev",
+   "text": "automated validation and independent review. At ClickTech I co-authored the",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_132"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 315.3,
+   "name": "internal standards that made small deliv",
+   "text": "internal standards that made small delivery tasks safely available to product",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_133"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 342.5,
+   "name": "managers. Yaup is the open version of th",
+   "text": "managers. Yaup is the open version of that method, and this site is built with it.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_134"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 386.7,
+   "width": 73.5,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_135"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 137,
+   "y": 400.7,
+   "name": "Issue",
+   "text": "Issue",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_136"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 215.5,
+   "y": 386.7,
+   "width": 66.3,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_137"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 232.5,
+   "y": 400.7,
+   "name": "Plan",
+   "text": "Plan",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_138"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 303.8,
+   "y": 386.7,
+   "width": 96.7,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_139"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 320.8,
+   "y": 400.7,
+   "name": "Approve",
+   "text": "Approve",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_140"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 422.5,
+   "y": 386.7,
+   "width": 71.5,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_141"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 439.5,
+   "y": 400.7,
+   "name": "Build",
+   "text": "Build",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_142"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 516,
+   "y": 386.7,
+   "width": 94.3,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_143"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 533,
+   "y": 400.7,
+   "name": "Validate",
+   "text": "Validate",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_144"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 120,
+   "y": 445.9,
+   "width": 87.8,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_145"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 137,
+   "y": 459.9,
+   "name": "Review",
+   "text": "Review",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_146"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 229.8,
+   "y": 445.9,
+   "width": 67.2,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_147"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 246.8,
+   "y": 459.9,
+   "name": "Ship",
+   "text": "Ship",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_148"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 96.8,
+   "name": "Toolbox",
+   "text": "Toolbox",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_149"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 180.2,
+   "name": "Leadership",
+   "text": "Leadership",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "1440_150"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 216.8,
+   "name": "Turnarounds, technical direction,",
+   "text": "Turnarounds, technical direction,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_151"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 244,
+   "name": "hiring, mentoring across time zones,",
+   "text": "hiring, mentoring across time zones,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_152"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 271.2,
+   "name": "delivery planning, executive",
+   "text": "delivery planning, executive",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_153"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 298.3,
+   "name": "communication",
+   "text": "communication",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_154"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 180.2,
+   "name": "Backend",
+   "text": "Backend",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "1440_155"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 216.8,
+   "name": "TypeScript, Node.js, NestJS, REST",
+   "text": "TypeScript, Node.js, NestJS, REST",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_156"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 244,
+   "name": "APIs, payments and subscriptions,",
+   "text": "APIs, payments and subscriptions,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_157"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 271.2,
+   "name": "PHP (Laravel, Symfony)",
+   "text": "PHP (Laravel, Symfony)",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_158"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 346.5,
+   "name": "Frontend",
+   "text": "Frontend",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "1440_159"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 383.1,
+   "name": "React, Vue, TypeScript",
+   "text": "React, Vue, TypeScript",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_160"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 346.5,
+   "name": "Cloud and infra",
+   "text": "Cloud and infra",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "1440_161"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 383.1,
+   "name": "AWS (EKS), Vercel, Railway, Docker,",
+   "text": "AWS (EKS), Vercel, Railway, Docker,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_162"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 410.3,
+   "name": "Kubernetes, Linux, SQL and NoSQL,",
+   "text": "Kubernetes, Linux, SQL and NoSQL,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_163"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 1040,
+   "y": 437.5,
+   "name": "CI/CD",
+   "text": "CI/CD",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_164"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 485.7,
+   "name": "AI delivery",
+   "text": "AI delivery",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "1440_165"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 522.3,
+   "name": "Coding-agent governance: guardrails,",
+   "text": "Coding-agent governance: guardrails,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_166"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 549.5,
+   "name": "templates, review gates, workflow",
+   "text": "templates, review gates, workflow",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_167"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_126"
+   },
+   "x": 740,
+   "y": 576.7,
+   "name": "design",
+   "text": "design",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_168"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_1440"
+   },
+   "x": 0,
+   "y": 3817.4,
+   "width": 1440,
+   "height": 579.9,
+   "name": "#contact",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "1440_169"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/1440-6.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "1440_170"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_170"
+    }
+   ],
+   "parent": {
+    "$ref": "1440_169"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "1440_170"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 579.9,
+    "name": "Exploded rotary telephone: body on rubber feet with its cradle, the dial lifted off with its finger wheel and ten holes, and the handset lifted off the cradle on a coiled cord.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 128,
+   "y": 149.7,
+   "width": 9,
+   "height": 9,
+   "name": "marker",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "1440_171"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 137,
+   "y": 144.2,
+   "name": "Looking for the next challenge",
+   "text": "Looking for the next challenge",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_172"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 120,
+   "y": 181.4,
+   "name": "Got a challenge worth",
+   "text": "Got a challenge worth",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_173"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 120,
+   "y": 236,
+   "name": "looking at sideways?",
+   "text": "looking at sideways?",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 52,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 54.6,
+    "letterSpacing": -0.52
+   }
+  },
+  "as": "1440_174"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 120,
+   "y": 318.4,
+   "name": "Tell me what you are building or what is",
+   "text": "Tell me what you are building or what is breaking. I reply to every serious message.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_175"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 792.7,
+   "y": 100.8,
+   "width": 527.3,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_176"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 809.7,
+   "y": 118.8,
+   "name": "me@erme2.com",
+   "text": "me@erme2.com",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_177"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 792.7,
+   "y": 168,
+   "width": 527.3,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_178"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 809.7,
+   "y": 186,
+   "name": "linkedin.com/in/arduinodigiosia",
+   "text": "linkedin.com/in/arduinodigiosia",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_179"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 792.7,
+   "y": 235.2,
+   "width": 527.3,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_180"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 809.7,
+   "y": 253.2,
+   "name": "github.com/erme2",
+   "text": "github.com/erme2",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_181"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 792.7,
+   "y": 302.4,
+   "width": 527.3,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_182"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 809.7,
+   "y": 320.4,
+   "name": "Download CV (PDF)",
+   "text": "Download CV (PDF)",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "1440_183"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 120,
+   "y": 415.5,
+   "width": 1200,
+   "height": 63.6,
+   "name": "tblock",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "1440_184"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 133,
+   "y": 428.5,
+   "name": "Drawing",
+   "text": "Drawing",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "1440_185"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 133,
+   "y": 447.7,
+   "name": "Arduino Di Giosia, software engineer",
+   "text": "Arduino Di Giosia, software engineer",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "1440_186"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 600.2,
+   "y": 416.5,
+   "width": 239.6,
+   "height": 61.6,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 1
+   }
+  },
+  "as": "1440_187"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 613.2,
+   "y": 428.5,
+   "name": "Location",
+   "text": "Location",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "1440_188"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 613.2,
+   "y": 447.7,
+   "name": "Nottingham, UK",
+   "text": "Nottingham, UK",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "1440_189"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 839.8,
+   "y": 416.5,
+   "width": 239.6,
+   "height": 61.6,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 1
+   }
+  },
+  "as": "1440_190"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 852.8,
+   "y": 428.5,
+   "name": "Revision",
+   "text": "Revision",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "1440_191"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 852.8,
+   "y": 447.7,
+   "name": "2026.12",
+   "text": "2026.12",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "1440_192"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 1079.4,
+   "y": 416.5,
+   "width": 239.6,
+   "height": 61.6,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 1
+   }
+  },
+  "as": "1440_193"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 1092.4,
+   "y": 428.5,
+   "name": "Sheet",
+   "text": "Sheet",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "1440_194"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "1440_169"
+   },
+   "x": 1092.4,
+   "y": 447.7,
+   "name": "1 of 1",
+   "text": "1 of 1",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "1440_195"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": 1,
+   "x": 1600,
+   "y": 0,
+   "width": 390,
+   "height": 6698,
+   "name": "Mobile — home",
+   "props": {
+    "fill": "#f8f5fb",
+    "cornerRadius": 0,
+    "clip": true
+   }
+  },
+  "as": "frame_390"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 0,
+   "width": 390,
+   "height": 6697.7,
+   "name": "#top",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb"
+   }
+  },
+  "as": "390_0"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 0,
+   "width": 390,
+   "height": 65,
+   "name": "top",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#2a1c40eb",
+    "stroke": "#ffffff26",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_1"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/portrait.png",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 17,
+   "width": 30,
+   "height": 30,
+   "mode": "fill",
+   "name": "image"
+  },
+  "as": "390_2"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 56,
+   "y": 21.4,
+   "name": "Arduino Di Giosia",
+   "text": "Arduino Di Giosia",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_3"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 325.3,
+   "y": 10.4,
+   "width": 48.7,
+   "height": 43.2,
+   "name": "navcv",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "390_4"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 339.3,
+   "y": 21.4,
+   "name": "CV",
+   "text": "CV",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#2a1c40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_5"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 65,
+   "width": 390,
+   "height": 1809.4,
+   "name": "hero",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "390_6"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-7.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_7"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_7"
+    }
+   ],
+   "parent": {
+    "$ref": "390_6"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_7"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 1809.4,
+    "name": "Cutaway of a 60% keyboard: keycaps on switches, bare switches on the plate, and the plate removed to show the circuit board with switch footprints, diodes, the microcontroller and the USB-C port.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 24,
+   "y": 57.5,
+   "width": 9,
+   "height": 9,
+   "name": "marker",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "390_8"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 33,
+   "y": 52,
+   "name": "Looking for the next challenge",
+   "text": "Looking for the next challenge",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_9"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 102.2,
+   "name": "Arduino Di Giosia",
+   "text": "Arduino Di Giosia",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 58.71,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 61.6,
+    "letterSpacing": -0.59
+   }
+  },
+  "as": "390_10"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 186.8,
+   "name": "Software engineer. Unconventional,",
+   "text": "Software engineer. Unconventional,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 20,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 32
+   }
+  },
+  "as": "390_11"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 218.8,
+   "name": "and curious about what comes next,",
+   "text": "and curious about what comes next,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 20,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 32
+   }
+  },
+  "as": "390_12"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 250.8,
+   "name": "AI included.",
+   "text": "AI included.",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Medium",
+    "fontSize": 20,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 32
+   }
+  },
+  "as": "390_13"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 297.8,
+   "name": "Twenty years of taking products from pro",
+   "text": "Twenty years of taking products from proof of",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_14"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 325,
+   "name": "concept to production, and building the ",
+   "text": "concept to production, and building the teams",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_15"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 352.2,
+   "name": "that keep them there, most recently as V",
+   "text": "that keep them there, most recently as VP of",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_16"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 379.4,
+   "name": "Engineering at ClickTech. Right now I am",
+   "text": "Engineering at ClickTech. Right now I am",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_17"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 406.6,
+   "name": "building the small projects I never had ",
+   "text": "building the small projects I never had time to",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_18"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 433.8,
+   "name": "explore, and looking for the next challe",
+   "text": "explore, and looking for the next challenge more",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_19"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 461,
+   "name": "than the next job title: a new role, a c",
+   "text": "than the next job title: a new role, a collaboration",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_20"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 488.1,
+   "name": "or a consulting engagement.",
+   "text": "or a consulting engagement.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_21"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 536.3,
+   "width": 108.4,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffd447",
+    "stroke": "#ffd447",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_22"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 36,
+   "y": 553.3,
+   "name": "Email me",
+   "text": "Email me",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#241638",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_23"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 136.4,
+   "y": 536.3,
+   "width": 138.4,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_24"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 156.4,
+   "y": 553.3,
+   "name": "Download CV",
+   "text": "Download CV",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_25"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 603.5,
+   "width": 104.3,
+   "height": 55.2,
+   "name": "btn",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 2,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_26"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 36,
+   "y": 620.5,
+   "name": "LinkedIn",
+   "text": "LinkedIn",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Bold",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_27"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 11.7,
+   "y": 682.9,
+   "width": 158.6,
+   "height": 175.6,
+   "name": "photo",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#00000022",
+      "offset": [
+       0,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff"
+   }
+  },
+  "as": "390_28"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/portrait.png",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 20.1,
+   "y": 691.3,
+   "width": 140.8,
+   "height": 140.8,
+   "mode": "fill",
+   "name": "Portrait of Arduino Di Giosia, deliberately rotated 90 degrees"
+  },
+  "as": "390_29"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 256.4,
+   "y": 723.2,
+   "name": "Yes, the photo is",
+   "text": "Yes, the photo is",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "390_30"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 184,
+   "y": 747,
+   "name": "sideways. On purpose: the",
+   "text": "sideways. On purpose: the",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "390_31"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 184,
+   "y": 770.7,
+   "name": "obvious way up is not",
+   "text": "obvious way up is not",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "390_32"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 184,
+   "y": 794.5,
+   "name": "always the useful one.",
+   "text": "always the useful one.",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 23.8
+   }
+  },
+  "as": "390_33"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-8.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_34"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_34"
+    }
+   ],
+   "parent": {
+    "$ref": "390_6"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_34"
+    }
+   ],
+   "props": {
+    "x": 16,
+    "y": 878.7,
+    "width": 358,
+    "height": 325.1,
+    "name": "icon"
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1239,
+   "width": 358,
+   "height": 570.4,
+   "name": "wrap",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_35"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1240,
+   "width": 358,
+   "height": 190.1,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff33",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_36"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1258,
+   "name": "Long experience",
+   "text": "Long experience",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 24,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 26.4,
+    "letterSpacing": -0.24
+   }
+  },
+  "as": "390_37"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1299.4,
+   "name": "Twenty years, from freelance code in Ita",
+   "text": "Twenty years, from freelance code in Italy to running",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_38"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1326.6,
+   "name": "engineering organisations. I have seen m",
+   "text": "engineering organisations. I have seen most of the",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_39"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1353.8,
+   "name": "ways software breaks, and how to put it ",
+   "text": "ways software breaks, and how to put it back",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_40"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1381,
+   "name": "together.",
+   "text": "together.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_41"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1430.1,
+   "width": 358,
+   "height": 190.1,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff33",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_42"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1448.1,
+   "name": "Stable and traffic-proof",
+   "text": "Stable and traffic-proof",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 24,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 26.4,
+    "letterSpacing": -0.24
+   }
+  },
+  "as": "390_43"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1489.5,
+   "name": "I make platforms calm: outages gone, rel",
+   "text": "I make platforms calm: outages gone, releases",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_44"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1516.7,
+   "name": "routine, systems that hold up when traff",
+   "text": "routine, systems that hold up when traffic spikes.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_45"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1543.9,
+   "name": "Reliability is a habit I build into team",
+   "text": "Reliability is a habit I build into teams, not a one-off",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_46"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1571.1,
+   "name": "fix.",
+   "text": "fix.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_47"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1638.3,
+   "name": "Works with anyone",
+   "text": "Works with anyone",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 24,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 26.4,
+    "letterSpacing": -0.24
+   }
+  },
+  "as": "390_48"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1679.7,
+   "name": "Engineers, product, finance, founders, e",
+   "text": "Engineers, product, finance, founders, executives.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_49"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1706.9,
+   "name": "Remote teams across time zones or one pe",
+   "text": "Remote teams across time zones or one person at a",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_50"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1734,
+   "name": "whiteboard. I adapt to the people, not t",
+   "text": "whiteboard. I adapt to the people, not the other way",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_51"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_6"
+   },
+   "x": 16,
+   "y": 1761.2,
+   "name": "round.",
+   "text": "round.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_52"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 1874.4,
+   "width": 390,
+   "height": 1205.8,
+   "name": "#work",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb",
+    "clip": true
+   }
+  },
+  "as": "390_53"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-9.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_54"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_54"
+    }
+   ],
+   "parent": {
+    "$ref": "390_53"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_54"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 1205.8,
+    "name": "Parts-catalogue exploded view of a V8 cylinder block: the block with both banks, bedplate and bolts below, a liner, gasket and head studs above the banks, front cover with seal, water pump, impeller, pulley and thermostat housing, oil pump and pickup, rear seals and an engine mount, each with a numbered callout.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 53,
+   "name": "Three ways we",
+   "text": "Three ways we",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_55"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 88.7,
+   "name": "could work together",
+   "text": "could work together",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_56"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 144,
+   "name": "I am after an interesting problem more t",
+   "text": "I am after an interesting problem more than",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "390_57"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 174.4,
+   "name": "a title. Any of these can be it.",
+   "text": "a title. Any of these can be it.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "390_58"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 237.8,
+   "width": 358,
+   "height": 254.4,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#ffd447ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_59"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 292.8,
+   "name": "A new role",
+   "text": "A new role",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_60"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 329.4,
+   "name": "Software engineer, hands-on",
+   "text": "Software engineer, hands-on",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_61"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 373.6,
+   "name": "A team or a product with a real problem ",
+   "text": "A team or a product with a real problem to",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_62"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 400.8,
+   "name": "solve. I can set technical direction, re",
+   "text": "solve. I can set technical direction, rebuild",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_63"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 428,
+   "name": "delivery and stay hands-on in the code.",
+   "text": "delivery and stay hands-on in the code.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_64"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 512.2,
+   "width": 358,
+   "height": 308.8,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#ff7a59ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_65"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 567.2,
+   "name": "A collaboration",
+   "text": "A collaboration",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_66"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 603.9,
+   "name": "Founders, makers, side projects with",
+   "text": "Founders, makers, side projects with",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_67"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 631.1,
+   "name": "ambition",
+   "text": "ambition",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_68"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 675.3,
+   "name": "Building something new and unusual? I",
+   "text": "Building something new and unusual? I",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_69"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 702.4,
+   "name": "like the early, uncertain part: shaping ",
+   "text": "like the early, uncertain part: shaping an",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_70"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 729.6,
+   "name": "idea, prototyping fast and getting it to",
+   "text": "idea, prototyping fast and getting it to",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_71"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 756.8,
+   "name": "production.",
+   "text": "production.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_72"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 16,
+   "y": 841,
+   "width": 358,
+   "height": 308.8,
+   "name": "offer",
+   "props": {
+    "effects": [
+     {
+      "type": "dropShadow",
+      "color": "#3a2756ff",
+      "offset": [
+       8,
+       8
+      ],
+      "radius": 0,
+      "spread": 0
+     }
+    ],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_73"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 896,
+   "name": "Consulting",
+   "text": "Consulting",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_74"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 932.7,
+   "name": "Short, focused engagements",
+   "text": "Short, focused engagements",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ff7a59",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_75"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 976.9,
+   "name": "Unstable production, slow releases,",
+   "text": "Unstable production, slow releases,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_76"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 1004.1,
+   "name": "payments and subscriptions, legacy PHP",
+   "text": "payments and subscriptions, legacy PHP",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_77"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 1031.3,
+   "name": "to TypeScript, AI-assisted delivery.",
+   "text": "to TypeScript, AI-assisted delivery.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_78"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 1058.4,
+   "name": "Diagnosis first, then a plan your team c",
+   "text": "Diagnosis first, then a plan your team can",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_79"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_53"
+   },
+   "x": 41,
+   "y": 1085.6,
+   "name": "own.",
+   "text": "own.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_80"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 3080.2,
+   "width": 390,
+   "height": 706.1,
+   "name": "#experience",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb"
+   }
+  },
+  "as": "390_81"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3077.2,
+   "name": "Experience",
+   "text": "Experience",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_82"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3129.5,
+   "width": 358,
+   "height": 437.8,
+   "name": "roles",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_83"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3129.5,
+   "width": 358,
+   "height": 145.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_84"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3146.5,
+   "name": "VP of Engineering",
+   "text": "VP of Engineering",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_85"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3173.8,
+   "name": "ClickTech",
+   "text": "ClickTech",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_86"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3212.1,
+   "name": "Nov 2025 – Aug 2026",
+   "text": "Nov 2025 – Aug 2026",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_87"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3236.1,
+   "name": "Nottingham, remote",
+   "text": "Nottingham, remote",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_88"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 340,
+   "y": 3185.8,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_89"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3275.1,
+   "width": 358,
+   "height": 145.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_90"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3292.1,
+   "name": "Engineer III",
+   "text": "Engineer III",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_91"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3319.4,
+   "name": "AJ Bell",
+   "text": "AJ Bell",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_92"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3357.7,
+   "name": "Mar 2023 – Oct 2025",
+   "text": "Mar 2023 – Oct 2025",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_93"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3381.7,
+   "name": "Manchester, hybrid",
+   "text": "Manchester, hybrid",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_94"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 340,
+   "y": 3331.4,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_95"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3420.7,
+   "width": 358,
+   "height": 145.6,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#2a1a40",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_96"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3437.7,
+   "name": "Head of Development",
+   "text": "Head of Development",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_97"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3465,
+   "name": "Moreniche",
+   "text": "Moreniche",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_98"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3503.3,
+   "name": "Mar 2017 – Mar 2023",
+   "text": "Mar 2017 – Mar 2023",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_99"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3527.3,
+   "name": "Nottingham",
+   "text": "Nottingham",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_100"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 340,
+   "y": 3477,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#3a2756",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_101"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3598.3,
+   "name": "Earlier: Lead Developer at Moreniche (20",
+   "text": "Earlier: Lead Developer at Moreniche (2016–17), DVO",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_102"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3622.3,
+   "name": "Media and Twist in Nottingham (2015–16),",
+   "text": "Media and Twist in Nottingham (2015–16), Head of",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_103"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3646.3,
+   "name": "Development at STI Company (2013–14), Le",
+   "text": "Development at STI Company (2013–14), Lead Developer",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_104"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3670.3,
+   "name": "at Arte (2010–12), and freelance softwar",
+   "text": "at Arte (2010–12), and freelance software development",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_105"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 16,
+   "y": 3694.3,
+   "name": "in Italy (2002–12).",
+   "text": "in Italy (2002–12).",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 15,
+    "fill": "#6a5a82",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 24
+   }
+  },
+  "as": "390_106"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 3786.3,
+   "width": 390,
+   "height": 786.2,
+   "name": "#projects",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "390_107"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-10.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_108"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_108"
+    }
+   ],
+   "parent": {
+    "$ref": "390_107"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_108"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 786.2,
+    "name": "Exploded reflex camera: sensor and rear screen pulled back, battery pulled down, pentaprism glass lifted out of its housing, the 45° mirror and the lens with its focus ring pulled forward along the optical axis.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 53,
+   "name": "Things I build",
+   "text": "Things I build",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_109"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 88.7,
+   "name": "when nobody asks",
+   "text": "when nobody asks",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_110"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 144,
+   "name": "Personal projects keep my hands in the",
+   "text": "Personal projects keep my hands in the",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "390_111"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 174.4,
+   "name": "code and let me try ideas properly.",
+   "text": "code and let me try ideas properly.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 19,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 30.4
+   }
+  },
+  "as": "390_112"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 237.8,
+   "width": 358,
+   "height": 492.5,
+   "name": "roles",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 0,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 1,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_113"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 237.8,
+   "width": 358,
+   "height": 98.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_114"
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/assets/omango-mark.png",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 258.4,
+   "width": 28,
+   "height": 25.4,
+   "mode": "fill",
+   "name": "image"
+  },
+  "as": "390_115"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 54,
+   "y": 254.8,
+   "name": "Omango",
+   "text": "Omango",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_116"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 290,
+   "name": "Native Mac app · experimental · v0.1.7",
+   "text": "Native Mac app · experimental · v0.1.7",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_117"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 340,
+   "y": 270.4,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_118"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 336,
+   "width": 358,
+   "height": 98.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_119"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 353,
+   "name": "Yaup",
+   "text": "Yaup",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_120"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 388.3,
+   "name": "AI agent workflow tooling",
+   "text": "AI agent workflow tooling",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_121"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 340,
+   "y": 368.7,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_122"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 434.3,
+   "width": 358,
+   "height": 98.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_123"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 451.3,
+   "name": "Pane",
+   "text": "Pane",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_124"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 486.6,
+   "name": "Laravel data-access control plane",
+   "text": "Laravel data-access control plane",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_125"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 340,
+   "y": 467,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_126"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 532.6,
+   "width": 358,
+   "height": 98.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_127"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 549.6,
+   "name": "Latte",
+   "text": "Latte",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_128"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 584.9,
+   "name": "React application foundation",
+   "text": "React application foundation",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_129"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 340,
+   "y": 565.3,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_130"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 630.9,
+   "width": 358,
+   "height": 98.3,
+   "name": "role",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff66",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_131"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 647.9,
+   "name": "erme2.com",
+   "text": "erme2.com",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 26,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.3,
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_132"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 16,
+   "y": 683.2,
+   "name": "This website, in the open",
+   "text": "This website, in the open",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 18,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "letterSpacing": -0.26
+   }
+  },
+  "as": "390_133"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_107"
+   },
+   "x": 340,
+   "y": 663.6,
+   "width": 34,
+   "height": 34,
+   "name": "chev",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "none",
+    "stroke": "#f3ecff",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_134"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 4572.5,
+   "width": 390,
+   "height": 1288.9,
+   "name": "#method",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#f8f5fb",
+    "clip": true
+   }
+  },
+  "as": "390_135"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-11.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_136"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_136"
+    }
+   ],
+   "parent": {
+    "$ref": "390_135"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_136"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 1288.9,
+    "name": "Exploded AI accelerator card: backplate, circuit board with the GPU die, six memory stacks and power stages, heatsink with fins and heat pipes, shroud with two fans, and the I/O bracket.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 53,
+   "name": "AI-assisted,",
+   "text": "AI-assisted,",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_137"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 88.7,
+   "name": "human-accountable",
+   "text": "human-accountable",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_138"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 147.4,
+   "name": "I use coding agents such as Codex and Cl",
+   "text": "I use coding agents such as Codex and Claude",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_139"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 174.6,
+   "name": "Code for bounded tasks, inside a method:",
+   "text": "Code for bounded tasks, inside a method: small",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_140"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 201.8,
+   "name": "issues, shared rules, read-only planning",
+   "text": "issues, shared rules, read-only planning, human",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_141"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 228.9,
+   "name": "approval, automated validation and indep",
+   "text": "approval, automated validation and independent",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_142"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 256.1,
+   "name": "review. At ClickTech I co-authored the i",
+   "text": "review. At ClickTech I co-authored the internal",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_143"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 283.3,
+   "name": "standards that made small delivery tasks",
+   "text": "standards that made small delivery tasks safely",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_144"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 310.5,
+   "name": "available to product managers. Yaup is t",
+   "text": "available to product managers. Yaup is the open",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_145"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 337.7,
+   "name": "version of that method, and this site is",
+   "text": "version of that method, and this site is built with",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_146"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 364.9,
+   "name": "it.",
+   "text": "it.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_147"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 409.1,
+   "width": 73.5,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_148"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 33,
+   "y": 423.1,
+   "name": "Issue",
+   "text": "Issue",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_149"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 111.5,
+   "y": 409.1,
+   "width": 66.3,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_150"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 128.5,
+   "y": 423.1,
+   "name": "Plan",
+   "text": "Plan",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_151"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 199.8,
+   "y": 409.1,
+   "width": 96.7,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_152"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 216.8,
+   "y": 423.1,
+   "name": "Approve",
+   "text": "Approve",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_153"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 468.3,
+   "width": 71.5,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_154"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 33,
+   "y": 482.3,
+   "name": "Build",
+   "text": "Build",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_155"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 109.5,
+   "y": 468.3,
+   "width": 94.3,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_156"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 126.5,
+   "y": 482.3,
+   "name": "Validate",
+   "text": "Validate",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_157"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 225.9,
+   "y": 468.3,
+   "width": 87.8,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_158"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 242.9,
+   "y": 482.3,
+   "name": "Review",
+   "text": "Review",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_159"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 527.4,
+   "width": 67.2,
+   "height": 49.2,
+   "name": "li",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#ffffff",
+    "stroke": "#2a1a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_160"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 33,
+   "y": 541.4,
+   "name": "Ship",
+   "text": "Ship",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_161"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 613.6,
+   "name": "Toolbox",
+   "text": "Toolbox",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_162"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 669.9,
+   "name": "Leadership",
+   "text": "Leadership",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "390_163"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 706.5,
+   "name": "Turnarounds, technical direction, hiring",
+   "text": "Turnarounds, technical direction, hiring,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_164"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 733.7,
+   "name": "mentoring across time zones, delivery pl",
+   "text": "mentoring across time zones, delivery planning,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_165"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 760.9,
+   "name": "executive communication",
+   "text": "executive communication",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_166"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 809.1,
+   "name": "Backend",
+   "text": "Backend",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "390_167"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 845.7,
+   "name": "TypeScript, Node.js, NestJS, REST APIs,",
+   "text": "TypeScript, Node.js, NestJS, REST APIs,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_168"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 872.8,
+   "name": "payments and subscriptions, PHP (Laravel",
+   "text": "payments and subscriptions, PHP (Laravel,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_169"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 900,
+   "name": "Symfony)",
+   "text": "Symfony)",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_170"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 948.2,
+   "name": "Frontend",
+   "text": "Frontend",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "390_171"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 984.8,
+   "name": "React, Vue, TypeScript",
+   "text": "React, Vue, TypeScript",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_172"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1033,
+   "name": "Cloud and infra",
+   "text": "Cloud and infra",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "390_173"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1069.6,
+   "name": "AWS (EKS), Vercel, Railway, Docker, Kube",
+   "text": "AWS (EKS), Vercel, Railway, Docker, Kubernetes,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_174"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1096.8,
+   "name": "Linux, SQL and NoSQL, CI/CD",
+   "text": "Linux, SQL and NoSQL, CI/CD",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_175"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1145,
+   "name": "AI delivery",
+   "text": "AI delivery",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 21,
+    "fill": "#3a2756",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 33.6
+   }
+  },
+  "as": "390_176"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1181.6,
+   "name": "Coding-agent governance: guardrails,",
+   "text": "Coding-agent governance: guardrails,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_177"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_135"
+   },
+   "x": 16,
+   "y": 1208.8,
+   "name": "templates, review gates, workflow design",
+   "text": "templates, review gates, workflow design",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#2a1a40",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_178"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "parent": {
+    "$ref": "frame_390"
+   },
+   "x": 0,
+   "y": 5861.5,
+   "width": 390,
+   "height": 836.2,
+   "name": "#contact",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "#3a2756",
+    "clip": true
+   }
+  },
+  "as": "390_179"
+ },
+ {
+  "command": "file.import",
+  "params": {
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/.export-work/vectors/390-12.svg",
+   "x": 0,
+   "y": 0
+  },
+  "as": "390_180"
+ },
+ {
+  "command": "node.reparent",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_180"
+    }
+   ],
+   "parent": {
+    "$ref": "390_179"
+   }
+  }
+ },
+ {
+  "command": "node.set",
+  "params": {
+   "ids": [
+    {
+     "$ref": "390_180"
+    }
+   ],
+   "props": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 836.2,
+    "name": "Exploded rotary telephone: body on rubber feet with its cradle, the dial lifted off with its finger wheel and ten holes, and the handset lifted off the cradle on a coiled cord.",
+    "opacity": 0.25
+   }
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 24,
+   "y": 81.5,
+   "width": 9,
+   "height": 9,
+   "name": "marker",
+   "props": {
+    "effects": [],
+    "cornerRadius": 50,
+    "fill": "#ffd447"
+   }
+  },
+  "as": "390_181"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 33,
+   "y": 76,
+   "name": "Looking for the next challenge",
+   "text": "Looking for the next challenge",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffd447",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_182"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 114.2,
+   "name": "Got a challenge worth",
+   "text": "Got a challenge worth",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_183"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 149.9,
+   "name": "looking at sideways?",
+   "text": "looking at sideways?",
+   "props": {
+    "fontFamily": "Barlow Condensed",
+    "fontStyle": "Bold",
+    "fontSize": 34,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 35.7,
+    "letterSpacing": -0.34
+   }
+  },
+  "as": "390_184"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 208.6,
+   "name": "Tell me what you are building or what is",
+   "text": "Tell me what you are building or what is breaking.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_185"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 235.8,
+   "name": "I reply to every serious message.",
+   "text": "I reply to every serious message.",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 17,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_186"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 316.9,
+   "width": 358,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_187"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 33,
+   "y": 334.9,
+   "name": "me@erme2.com",
+   "text": "me@erme2.com",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_188"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 384.1,
+   "width": 358,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_189"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 33,
+   "y": 402.1,
+   "name": "linkedin.com/in/arduinodigiosia",
+   "text": "linkedin.com/in/arduinodigiosia",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_190"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 451.3,
+   "width": 358,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_191"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 33,
+   "y": 469.3,
+   "name": "github.com/erme2",
+   "text": "github.com/erme2",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_192"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 518.5,
+   "width": 358,
+   "height": 57.2,
+   "name": "a",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_193"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 33,
+   "y": 536.5,
+   "name": "Download CV (PDF)",
+   "text": "Download CV (PDF)",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "SemiBold",
+    "fontSize": 17,
+    "fill": "#ffffff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 27.2
+   }
+  },
+  "as": "390_194"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 16,
+   "y": 631.7,
+   "width": 358,
+   "height": 148.5,
+   "name": "tblock",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff80",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   }
+  },
+  "as": "390_195"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 29,
+   "y": 644.7,
+   "name": "Drawing",
+   "text": "Drawing",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "390_196"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 29,
+   "y": 663.9,
+   "name": "Arduino Di Giosia,",
+   "text": "Arduino Di Giosia,",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "390_197"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 29,
+   "y": 686.3,
+   "name": "software engineer",
+   "text": "software engineer",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "390_198"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 195,
+   "y": 632.7,
+   "width": 178,
+   "height": 84,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_199"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 207,
+   "y": 645.7,
+   "name": "Location",
+   "text": "Location",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "390_200"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 207,
+   "y": 664.9,
+   "name": "Nottingham, UK",
+   "text": "Nottingham, UK",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "390_201"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 17,
+   "y": 716.7,
+   "width": 178,
+   "height": 62.6,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_202"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 29,
+   "y": 729.7,
+   "name": "Revision",
+   "text": "Revision",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "390_203"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 29,
+   "y": 748.8,
+   "name": "2026.12",
+   "text": "2026.12",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "390_204"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "rectangle",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 195,
+   "y": 716.7,
+   "width": 178,
+   "height": 62.6,
+   "name": "div",
+   "props": {
+    "effects": [],
+    "cornerRadius": 0,
+    "fill": "none",
+    "stroke": "#ffffff55",
+    "strokeTopWeight": 1,
+    "strokeRightWeight": 0,
+    "strokeBottomWeight": 0,
+    "strokeLeftWeight": 0
+   }
+  },
+  "as": "390_205"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 207,
+   "y": 729.7,
+   "name": "Sheet",
+   "text": "Sheet",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Medium",
+    "fontSize": 12,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 19.2
+   }
+  },
+  "as": "390_206"
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "text",
+   "parent": {
+    "$ref": "390_179"
+   },
+   "x": 207,
+   "y": 748.8,
+   "name": "1 of 1",
+   "text": "1 of 1",
+   "props": {
+    "fontFamily": "Barlow",
+    "fontStyle": "Regular",
+    "fontSize": 14,
+    "fill": "#f3ecff",
+    "textAutoResize": "widthAndHeight",
+    "textAlign": "left",
+    "lineHeight": 22.4
+   }
+  },
+  "as": "390_207"
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "ids": [
+    {
+     "$ref": "frame_1440"
+    }
+   ],
+   "format": "png",
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/figcraft-desktop.png"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "ids": [
+    {
+     "$ref": "frame_390"
+    }
+   ],
+   "format": "png",
+   "path": "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/blueprint-violet/figcraft/figcraft-mobile.png"
+  }
+ },
+ {
+  "command": "text.missingFonts",
+  "params": {}
+ }
+]

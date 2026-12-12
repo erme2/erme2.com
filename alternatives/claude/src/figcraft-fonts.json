@@ -1,0 +1,48 @@
+[
+ {
+  "id": "blueprint",
+  "paths": [
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Regular.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Medium.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-SemiBold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Bold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Medium.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-SemiBold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Bold.ttf"
+  ]
+ },
+ {
+  "id": "flow",
+  "paths": [
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/SpaceGrotesk.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Inter.ttf"
+  ]
+ },
+ {
+  "id": "circuit",
+  "paths": [
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/IBMPlexSans.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/IBMPlexMono-Medium.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/IBMPlexMono-SemiBold.ttf"
+  ]
+ },
+ {
+  "id": "whiteboard",
+  "paths": [
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Figtree.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Caveat.ttf"
+  ]
+ },
+ {
+  "id": "blueprint-violet",
+  "paths": [
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Regular.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Medium.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-SemiBold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/Barlow-Bold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Medium.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-SemiBold.ttf",
+   "/Volumes/code/yaup/repos/erme2.com/alternatives/claude/fonts/BarlowCondensed-Bold.ttf"
+  ]
+ }
+]

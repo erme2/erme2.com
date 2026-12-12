@@ -1,0 +1,9 @@
+---
+import PortfolioDesign from '../../components/design/PortfolioDesign.astro';
+import themes from '../../styles/designs/themes.json';
+export function getStaticPaths() {
+  return themes.map(theme => ({params: { theme: theme.id }, props: { theme }}));
+}
+const { theme } = Astro.props;
+---
+<PortfolioDesign theme={theme} />
