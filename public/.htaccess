@@ -18,9 +18,13 @@ AddDefaultCharset utf-8
   AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/css text/xml application/xml application/javascript text/javascript application/json image/svg+xml application/manifest+json
 </IfModule>
 
-# Caching: fonts and images change rarely (30 days); pages are revalidated on every visit.
+# Caching: theme fonts, images and drawings are linked with ?v=<content hash>, so they can be cached for a year;
+# icons for 30 days; pages are revalidated on every visit.
 <IfModule mod_headers.c>
-  <FilesMatch "\.(woff2|webp|png|jpg|ico|svg|webmanifest)$">
+  <FilesMatch "\.(woff2|webp|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpg|ico|webmanifest)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
   <FilesMatch "\.html$">

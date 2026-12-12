@@ -14,8 +14,8 @@ SWITCH = """<script>{const t=new URLSearchParams(location.search).get('theme');c
 
 FONTS = {  # families per theme, and the face to preload (the body text)
     "whiteboard": (["Figtree", "Caveat"], "Figtree"),
-    "blue": (["Barlow", "Barlow Condensed"], "Barlow-Regular"),
-    "purple": (["Barlow", "Barlow Condensed"], "Barlow-Regular"),
+    "blue": (["Barlow", "Barlow Condensed"], "Barlow-Regular BarlowCondensed-Bold Barlow-Medium Barlow-SemiBold Barlow-Bold BarlowCondensed-Medium"),
+    "purple": (["Barlow", "Barlow Condensed"], "Barlow-Regular BarlowCondensed-Bold Barlow-Medium Barlow-SemiBold Barlow-Bold BarlowCondensed-Medium"),
     "flowchart": (["Space Grotesk", "Inter"], "Inter"),
     "board": (["IBM Plex Sans", "IBM Plex Mono"], "IBMPlexSans"),
 }
@@ -31,8 +31,9 @@ def fonts_for(slug):
     faces = [f.replace("font-family:Caveat;src:url(/themes/fonts/Caveat.woff2) format(\"woff2\");font-weight:400 700", "font-family:Caveat;src:url(/themes/fonts/Caveat.woff2) format(\"woff2\");font-weight:700")
               .replace("font-family:Inter;src:url(/themes/fonts/Inter.woff2) format(\"woff2\");font-weight:100 900", "font-family:Inter;src:url(/themes/fonts/Inter.woff2) format(\"woff2\");font-weight:300 800")
              for f in faces]
-    return (f'<link rel="preload" as="font" type="font/woff2" crossorigin href="/themes/fonts/{pre}.woff2">\n'
-            "<style>" + "".join(x.strip() for x in faces) + "</style>")
+    # every face visible in the first screen is preloaded, so text does not reflow when the fonts arrive
+    return ("".join(f'<link rel="preload" as="font" type="font/woff2" crossorigin href="/themes/fonts/{p}.woff2">\n' for p in pre.split())
+            + "<style>" + "".join(x.strip() for x in faces) + "</style>")
 
 
 def anatomy_css(slug):
@@ -93,15 +94,58 @@ def external_figures(html, slug):
     return html.replace("</body>", LATE + "\n</body>", 1)
 
 
+import hashlib
+_ROOTS = {"fonts": "site/fonts", "assets": "site/assets", "icons": "out/icons"}
+
+
+def version_assets(html):
+    """Add ?v=<content hash> to every font, image and icon URL, so a changed file gets a new URL and
+    Cloudflare or a browser can never keep serving the old one (the files are cached for a year)."""
+    def tag(m):
+        folder, name = m.group(1), m.group(2)
+        path = os.path.join(_ROOTS[folder], name)
+        if not os.path.exists(path):
+            return m.group(0)
+        return f"/themes/{folder}/{name}?v=" + hashlib.md5(open(path, "rb").read()).hexdigest()[:8]
+    return re.sub(r"/themes/(fonts|assets|icons)/([A-Za-z0-9._-]+\.(?:woff2|webp|svg|png|ico|webmanifest))", tag, html)
+
+
+# Fallback faces sized like Barlow, so the page keeps the same line breaks while the web fonts load
+# (no layout shift when they swap in). Measured against Arial on the hero copy.
+BARLOW_FB = ('@font-face{font-family:"Barlow fb";src:local("Arial"),local("Helvetica"),local("Liberation Sans");'
+             'size-adjust:97.6%;ascent-override:102.5%;descent-override:20.5%;line-gap-override:0%}'
+             '@font-face{font-family:"Barlow Condensed fb";src:local("Arial"),local("Helvetica"),local("Liberation Sans");'
+             'size-adjust:82.2%;ascent-override:121.6%;descent-override:24.3%;line-gap-override:0%}')
+
+
+def barlow_fallbacks(html):
+    for a, b in (('"Barlow Condensed","Arial Narrow"', '"Barlow Condensed","Barlow Condensed fb","Arial Narrow"'),
+                 ('"Barlow Condensed",sans-serif', '"Barlow Condensed","Barlow Condensed fb",sans-serif'),
+                 ('Barlow,system-ui', 'Barlow,"Barlow fb",system-ui'), ('Barlow,sans-serif', 'Barlow,"Barlow fb",sans-serif')):
+        html = html.replace(a, b)
+    html = re.sub(r'font-family:"Barlow Condensed"(?=[;}])', 'font-family:"Barlow Condensed","Barlow Condensed fb"', html)
+    html = re.sub(r'font-family:Barlow(?=[;}])', 'font-family:Barlow,"Barlow fb"', html)
+    return html.replace("</style>", BARLOW_FB + "</style>", 1)
+
+
 def site(html, slug):
     html = external_figures(html, slug)
     for a, b in (("../assets/", "/themes/assets/"), ("../fonts/", "/themes/fonts/"), ("../icons/", "/themes/icons/")):
         html = html.replace(a, b)
+    if slug in ("blue", "purple"):
+        html = barlow_fallbacks(html)
     html = html.replace('<link href="/themes/fonts/fonts.css" rel="stylesheet">', fonts_for(slug))
     for n in WEBP:
         html = html.replace(f"/themes/assets/{n}.png", f"/themes/assets/{n}.webp")
     # a blurred sticky header is costly to repaint on phones: use a solid bar instead
     html = html.replace("backdrop-filter:blur(6px)", "").replace("background:#fbfbf8ee", "background:#fbfbf8").replace("background:#0f1211ee", "background:#0f1211")
+    # the portrait is shown at 30-150 px: let the browser pick a file that size
+    html = html.replace('<img src="/themes/assets/portrait.webp" alt="" width="30" height="30">',
+                        '<img src="/themes/assets/portrait-64.webp" alt="" width="30" height="30">')
+    html = html.replace('<img src="/themes/assets/portrait.webp" width="300" height="300"',
+                        '<img src="/themes/assets/portrait.webp" srcset="/themes/assets/portrait-128.webp 128w, /themes/assets/portrait-200.webp 200w, /themes/assets/portrait.webp 300w" '
+                        'sizes="(max-width: 820px) 104px, 150px" width="300" height="300"')
+    html = version_assets(html)
     html = html.replace('<meta name="robots" content="noindex">\n', "")
     html = re.sub(r'<meta name="claude:search"[^>]*>\n', "", html)
     # the live site loads PostHog itself; drop the proposal's placeholder click hook
