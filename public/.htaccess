@@ -5,3 +5,13 @@
   RewriteCond %{QUERY_STRING} (^|&)theme=(blue|purple|flowchart|board)(&|$)
   RewriteRule ^(index\.html)?$ /themes/%2/index.html [L]
 </IfModule>
+
+# Caching: fonts and images change rarely (30 days); pages are revalidated on every visit.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2|webp|png|jpg|ico|svg|webmanifest)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>

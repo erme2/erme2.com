@@ -82,7 +82,7 @@ C = {
     "omango": {
         "name": "Omango",
         "label": "Native Mac app · experimental · v0.1.7",
-        "body": "AI wrote all of Omango’s code. Omango copies original photos and videos from a Photos or iPhoto library, or straight from an iPhone or camera, to a folder, external disk, network share or Amazon S3 bucket. Files land in dated year/month/day folders that open in Finder without the app, and Omango keeps a record of what it has already copied.",
+        "body": "Use the right tool for the job: you can’t fix every problem with a hammer and a screwdriver. Until now, learning a new language blocked many projects and many coders. AI changes that too, and Omango is how I tested it: a native Mac app in Swift, built without knowing Swift, with AI writing all of the code. It copies original photos and videos from a Photos or iPhoto library, or straight from an iPhone or camera, to a folder, external disk, network share or Amazon S3 bucket, in dated year/month/day folders that open in Finder without the app.",
         "stack": "SwiftUI · SQLite · Amazon S3",
         "site": "https://omango.erme2.com",
         "repo": "https://github.com/erme2/omango",
