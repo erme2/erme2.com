@@ -60,7 +60,7 @@ body{font:17px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--i
 h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0 0 .45em}
 h2{font-size:clamp(32px,4.4vw,50px);text-wrap:balance}
 h3{font-size:24px}
-.top{position:sticky;top:0;z-index:20;background:#fffffff0;border-bottom:2px solid var(--ink)}
+.top{position:sticky;top:0;z-index:20;--menu-bg:#fff;--menu-line:2px solid var(--ink);--burger-r:999px;background:#fffffff0;border-bottom:2px solid var(--ink)}
 .brand::before{content:"";width:14px;height:14px;background:var(--c);border-radius:50%;box-shadow:18px 0 0 var(--y),36px 0 0 var(--b);margin-right:44px}
 .navcv{background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600}
 .btn{display:inline-block;padding:13px 20px;border:2px solid var(--ink);border-radius:999px;background:var(--y);color:var(--ink);font-weight:700;text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
@@ -139,7 +139,7 @@ section{padding:clamp(56px,7vw,100px) 0}
 .clinks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .clinks a{display:block;background:#fff;color:var(--ink);border-radius:999px;padding:13px 22px;font-weight:600;text-decoration:none;border:2px solid #fff}
 .clinks li:nth-child(1) a{background:var(--y)}.clinks a:hover{background:var(--l)}
-.foot{padding:22px 0;font-size:14px;color:var(--mut)}
+.foot a{color:inherit}.foot{padding:22px 0;font-size:14px;color:var(--mut)}
 @media(max-width:760px){.cg{grid-template-columns:1fr}}
 """
 
@@ -190,5 +190,5 @@ def render():
 {contact_links()}
 </div></section>
 </main>
-<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · Built in the open on GitHub</footer>
+<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · Built in the open on GitHub · {LEGAL}</footer>
 """ + tail()

@@ -110,7 +110,7 @@ h2{font-size:clamp(34px,4.6vw,52px);text-wrap:balance}
 h3{font-size:26px}
 .grid{background-color:var(--bp);background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px;color:var(--line)}
 .paper{background-color:var(--paper);background-image:linear-gradient(#1a4a8c10 1px,transparent 1px),linear-gradient(90deg,#1a4a8c10 1px,transparent 1px);background-size:24px 24px}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bp2) 92%,transparent);color:var(--line);backdrop-filter:blur(6px);border-bottom:1px solid #ffffff26}
+.top{position:sticky;top:0;z-index:20;--menu-bg:var(--bp2);--menu-line:1px solid #ffffff40;--burger-r:0;background:color-mix(in srgb,var(--bp2) 92%,transparent);color:var(--line);backdrop-filter:blur(6px);border-bottom:1px solid #ffffff26}
 .top .brand img{width:30px;height:30px;border:1.5px solid var(--line)}
 .navcv{color:var(--bp2);background:var(--y);padding:8px 14px;text-decoration:none;font-weight:700}
 .btn{display:inline-block;padding:12px 18px;background:var(--y);color:#13213a;font-weight:700;text-decoration:none;border:2px solid var(--y)}
@@ -194,7 +194,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 .clinks a:hover{background:var(--y);color:var(--bp2);border-color:var(--y)}
 .tblock{margin-top:56px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;border:1.5px solid #ffffff80;font-size:14px}
 .tblock div{padding:10px 12px;border-left:1px solid #ffffff55}.tblock div:first-child{border:0}
-.tblock b{display:block;font-size:12px;opacity:.75;font-weight:500}
+.tb-links a{color:inherit}.tblock b{display:block;font-size:12px;opacity:.75;font-weight:500}
 @media(max-width:760px){.cg{grid-template-columns:1fr}.tblock{grid-template-columns:1fr 1fr}.tblock div{border-left:0;border-top:1px solid #ffffff55}}
 """
 
@@ -258,7 +258,7 @@ def render(variant=""):
 <section id="contact" class="grid has-bg"><div class="iso kbd-iso bgfig bg-phone" aria-hidden="true">{FIG["phone"]}</div><div class="wrap">
 <div class="cg"><div><p class="status">{e(o['status'])}</p><h2>Got a challenge worth looking at sideways?</h2><p>Tell me what you are building or what is breaking. I reply to every serious message.</p></div>
 {contact_links()}</div>
-<div class="tblock" role="contentinfo"><div><b>Drawing</b>{e(o['name'])}, software engineer</div><div><b>Location</b>Nottingham, UK</div><div><b>Revision</b>2026.12</div><div><b>Sheet</b>1 of 1</div></div>
+<div class="tblock" role="contentinfo"><div><b>Drawing</b>{e(o['name'])}, software engineer</div><div><b>Location</b>Nottingham, UK</div><div><b>Revision</b>2026.12</div><div class="tb-links"><b>Index</b>{LEGAL}</div></div>
 </div></section>
 </main>
 """ + tail()

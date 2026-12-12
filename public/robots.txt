@@ -1,0 +1,6 @@
+# Search engines and AI agents are welcome to read this site.
+User-agent: *
+Allow: /
+Disallow: /designs/
+
+Sitemap: https://erme2.com/sitemap.xml

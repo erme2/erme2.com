@@ -91,7 +91,7 @@ h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0 0 .45em;font-weight:800
 h2{font-size:clamp(34px,4.6vw,52px);text-wrap:balance}
 h3{font-size:24px}
 .hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700}
-.top{position:sticky;top:0;z-index:20;background:#fbfbf8ee;border-bottom:6px solid var(--frame);backdrop-filter:blur(6px)}
+.top{position:sticky;top:0;z-index:20;--menu-bg:#fbfbf8;--menu-line:6px solid var(--frame);--burger-r:10px;background:#fbfbf8ee;border-bottom:6px solid var(--frame);backdrop-filter:blur(6px)}
 .brand::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--red);box-shadow:inset -4px -4px 0 #0003}
 .navcv{background:var(--ink);color:#fff;padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700}
 .btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--bl);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--bl)}
@@ -165,7 +165,7 @@ section{padding:clamp(56px,7vw,100px) 0}
 .clinks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .clinks a{display:block;padding:12px 16px;border:2.5px solid var(--ink);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;color:var(--ink);text-decoration:none;font-weight:700}
 .clinks a:hover{background:var(--sy)}
-.foot{padding:28px 0 44px;color:var(--mut);font-size:14px}
+.foot a{color:inherit}.foot{padding:28px 0 44px;color:var(--mut);font-size:14px}
 @media(max-width:760px){.cg{grid-template-columns:1fr}}
 """
 
@@ -221,5 +221,5 @@ def render():
 {contact_links()}
 </div></section>
 </main>
-<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · drawn in the open on GitHub</footer>
+<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · drawn in the open on GitHub · {LEGAL}</footer>
 """ + tail()
