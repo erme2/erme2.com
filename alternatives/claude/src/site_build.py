@@ -40,6 +40,18 @@ def anatomy_css(slug):
     return css
 
 
+LATE = """<script>{
+// Background drawings are decoration: none is requested until the page has loaded. The hero keyboard comes
+// first; the section drawings wait until their section is about to scroll into view. Each fades in over 0.5 s.
+const show=(i)=>{i.addEventListener('load',()=>requestAnimationFrame(()=>i.classList.add('in')),{once:true});i.src=i.dataset.src;i.removeAttribute('data-src');};
+const go=()=>{const all=[...document.querySelectorAll('img.late[data-src]')];if(!all.length)return;show(all.shift());
+if(!('IntersectionObserver' in window)){all.forEach(show);return;}
+const io=new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target);}}),{rootMargin:'300px 0px'});
+all.forEach((i)=>io.observe(i));};
+const idle=()=>('requestIdleCallback' in window?requestIdleCallback(go,{timeout:1500}):setTimeout(go,200));
+document.readyState==='complete'?idle():addEventListener('load',idle,{once:true});}</script>"""
+
+
 def external_figures(html, slug):
     """Blueprint drawings move out of the page into cacheable SVG files, so the HTML is small and paints sooner."""
     if slug not in ("blue", "purple"):
@@ -57,12 +69,17 @@ def external_figures(html, slug):
             svg = svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1)
         open(f"site/assets/{slug}-{name}.svg", "w").write(svg)
         n[0] += 1
-        lazy = 'fetchpriority="high"' if name == "keyboard" else 'loading="lazy"'
-        return f'<div class="{place}" aria-hidden="true"><img src="/themes/assets/{slug}-{name}.svg" alt="" {lazy} decoding="async"></div>'
+        src = f"/themes/assets/{slug}-{name}.svg"
+        # every drawing is fetched only after the page has loaded, then faded in (see LATE)
+        return (f'<div class="{place}" aria-hidden="true"><img class="late" data-src="{src}" alt="" decoding="async">'
+                f'<noscript><img src="{src}" alt=""></noscript></div>')
 
     html = re.sub(r'<div class="(iso (?:kbd|eng)-iso [^"]*)" aria-hidden="true">(<svg.*?</svg>)</div>', out, html, flags=re.S)
     assert n[0] == 5, (slug, n[0])
-    return html.replace("</style>", ".kbd-bg img,.bgfig img{display:block;width:100%;height:100%;object-fit:cover}</style>", 1)
+    html = html.replace("</style>", ".kbd-bg img,.bgfig img{display:block;width:100%;height:100%;object-fit:cover}"
+                        ".late{opacity:0;transition:opacity .5s ease}.late.in{opacity:1}"
+                        "@media(prefers-reduced-motion:reduce){.late{transition:none}}</style>", 1)
+    return html.replace("</body>", LATE + "\n</body>", 1)
 
 
 def site(html, slug):
