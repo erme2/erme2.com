@@ -1,5 +1,3 @@
-import posthog from "posthog-js";
-
 const posthogKey = import.meta.env.PUBLIC_POSTHOG_KEY;
 const posthogHost = import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://eu.i.posthog.com";
 
@@ -12,14 +10,16 @@ type AnalyticsLink = HTMLAnchorElement & {
 
 const scrollDepthThresholds = [25, 50, 75, 100] as const;
 
-// PostHog starts once the page has loaded and the browser is idle, so it never competes with first paint.
+// PostHog is downloaded and started only once the page has loaded and the browser is idle, so its library
+// (the biggest script on the site) never competes with the first paint.
 const whenIdle = (start: () => void) => {
-  const run = () => ("requestIdleCallback" in window ? window.requestIdleCallback(start, { timeout: 4000 }) : window.setTimeout(start, 1500));
+  const run = () => ("requestIdleCallback" in window ? window.requestIdleCallback(start, { timeout: 4000 }) : setTimeout(start, 1500));
   if (document.readyState === "complete") run();
   else window.addEventListener("load", run, { once: true });
 };
 
-if (posthogKey) whenIdle(() => {
+if (posthogKey) whenIdle(async () => {
+  const { default: posthog } = await import("posthog-js");
   const currentPath = window.location.pathname;
   const capturedSessionEvents = new Set<string>();
   const captureOncePerSession = (

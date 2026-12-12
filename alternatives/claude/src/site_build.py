@@ -27,6 +27,10 @@ def fonts_for(slug):
     fams, pre = FONTS[slug]
     faces = [f.replace(".ttf) format(\"truetype\")", ".woff2) format(\"woff2\")").replace("url(", "url(/themes/fonts/")
              for f in FACES if any(f'font-family:{fam};' in f or f'font-family:"{fam}";' in f for fam in fams)]
+    # the variable fonts are trimmed to the weights the themes use (see README): keep the ranges in step
+    faces = [f.replace("font-family:Caveat;src:url(/themes/fonts/Caveat.woff2) format(\"woff2\");font-weight:400 700", "font-family:Caveat;src:url(/themes/fonts/Caveat.woff2) format(\"woff2\");font-weight:700")
+              .replace("font-family:Inter;src:url(/themes/fonts/Inter.woff2) format(\"woff2\");font-weight:100 900", "font-family:Inter;src:url(/themes/fonts/Inter.woff2) format(\"woff2\");font-weight:300 800")
+             for f in faces]
     return (f'<link rel="preload" as="font" type="font/woff2" crossorigin href="/themes/fonts/{pre}.woff2">\n'
             "<style>" + "".join(x.strip() for x in faces) + "</style>")
 
@@ -44,7 +48,10 @@ LATE = """<script>{
 // Background drawings are decoration: none is requested until the page has loaded. The hero keyboard comes
 // first; the section drawings wait until their section is about to scroll into view. Each fades in over 0.5 s.
 const show=(i)=>{i.addEventListener('load',()=>requestAnimationFrame(()=>i.classList.add('in')),{once:true});i.src=i.dataset.src;i.removeAttribute('data-src');};
-const go=()=>{const all=[...document.querySelectorAll('img.late[data-src]')];if(!all.length)return;show(all.shift());
+const fade=(el)=>{el.classList.add('late');requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('in')));};
+const go=()=>{const hero=document.querySelector('[data-svg]');
+if(hero)fetch(hero.dataset.svg).then((r)=>r.text()).then((t)=>{hero.insertAdjacentHTML('beforeend',t);const s=hero.querySelector('svg');if(s)fade(s);}).catch(()=>{});
+const all=[...document.querySelectorAll('img.late[data-src]')];
 if(!('IntersectionObserver' in window)){all.forEach(show);return;}
 const io=new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target);}}),{rootMargin:'300px 0px'});
 all.forEach((i)=>io.observe(i));};
@@ -70,13 +77,17 @@ def external_figures(html, slug):
         open(f"site/assets/{slug}-{name}.svg", "w").write(svg)
         n[0] += 1
         src = f"/themes/assets/{slug}-{name}.svg"
-        # every drawing is fetched only after the page has loaded, then faded in (see LATE)
+        # every drawing is fetched only after the page has loaded, then faded in (see LATE). The hero keyboard
+        # is inserted as inline SVG rather than an image, so it never counts as the page's main content.
+        if name == "keyboard":
+            return (f'<div class="{place}" aria-hidden="true" data-svg="{src}">'
+                    f'<noscript><img src="{src}" alt=""></noscript></div>')
         return (f'<div class="{place}" aria-hidden="true"><img class="late" data-src="{src}" alt="" decoding="async">'
                 f'<noscript><img src="{src}" alt=""></noscript></div>')
 
     html = re.sub(r'<div class="(iso (?:kbd|eng)-iso [^"]*)" aria-hidden="true">(<svg.*?</svg>)</div>', out, html, flags=re.S)
     assert n[0] == 5, (slug, n[0])
-    html = html.replace("</style>", ".kbd-bg img,.bgfig img{display:block;width:100%;height:100%;object-fit:cover}"
+    html = html.replace("</style>", ".kbd-bg img,.bgfig img,.kbd-bg>svg{display:block;width:100%;height:100%;object-fit:cover}"
                         ".late{opacity:0;transition:opacity .5s ease}.late.in{opacity:1}"
                         "@media(prefers-reduced-motion:reduce){.late{transition:none}}</style>", 1)
     return html.replace("</body>", LATE + "\n</body>", 1)

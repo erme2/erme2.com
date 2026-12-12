@@ -285,7 +285,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 .tb-links a{color:inherit}.tblock b{display:block;font-size:12px;opacity:.75;font-weight:500}
 @media(max-width:760px){.cg{grid-template-columns:1fr}.tblock{grid-template-columns:1fr 1fr}.tblock div{border-left:0;border-top:1px solid #ffffff55}}
 
-.kbd-bg img,.bgfig img{display:block;width:100%;height:100%;object-fit:cover}.late{opacity:0;transition:opacity .5s ease}.late.in{opacity:1}@media(prefers-reduced-motion:reduce){.late{transition:none}}</style>
+.kbd-bg img,.bgfig img,.kbd-bg>svg{display:block;width:100%;height:100%;object-fit:cover}.late{opacity:0;transition:opacity .5s ease}.late.in{opacity:1}@media(prefers-reduced-motion:reduce){.late{transition:none}}</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -293,7 +293,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 <a class="brand" href="#top"><img src="/themes/assets/portrait.webp" alt="" width="30" height="30">Arduino Di Giosia</a><ul id="navlist"><li><a href="#work">Work with me</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#method">Method</a></li><li><a href="#contact">Contact</a></li></ul><a class="navcv" href="/cv/arduino-di-giosia.pdf" data-analytics-event="cv_download_clicked" data-analytics-label="Nav CV">CV</a><button class="burger" type="button" aria-expanded="false" aria-controls="navlist" aria-label="Menu"><span></span><span></span><span></span></button></nav></header>
 <main id="main">
 <section class="hero grid" aria-labelledby="h1">
-<div class="kbd-bg" aria-hidden="true"><img class="late" data-src="/themes/assets/blue-keyboard.svg" alt="" decoding="async"><noscript><img src="/themes/assets/blue-keyboard.svg" alt=""></noscript></div>
+<div class="kbd-bg" aria-hidden="true" data-svg="/themes/assets/blue-keyboard.svg"><noscript><img src="/themes/assets/blue-keyboard.svg" alt=""></noscript></div>
 <div class="wrap hero-g">
 <div>
 <p class="status">Looking for the next challenge</p>
@@ -380,7 +380,10 @@ document.querySelectorAll('details.role').forEach((d) => {
 // Background drawings are decoration: none is requested until the page has loaded. The hero keyboard comes
 // first; the section drawings wait until their section is about to scroll into view. Each fades in over 0.5 s.
 const show=(i)=>{i.addEventListener('load',()=>requestAnimationFrame(()=>i.classList.add('in')),{once:true});i.src=i.dataset.src;i.removeAttribute('data-src');};
-const go=()=>{const all=[...document.querySelectorAll('img.late[data-src]')];if(!all.length)return;show(all.shift());
+const fade=(el)=>{el.classList.add('late');requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('in')));};
+const go=()=>{const hero=document.querySelector('[data-svg]');
+if(hero)fetch(hero.dataset.svg).then((r)=>r.text()).then((t)=>{hero.insertAdjacentHTML('beforeend',t);const s=hero.querySelector('svg');if(s)fade(s);}).catch(()=>{});
+const all=[...document.querySelectorAll('img.late[data-src]')];
 if(!('IntersectionObserver' in window)){all.forEach(show);return;}
 const io=new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target);}}),{rootMargin:'300px 0px'});
 all.forEach((i)=>io.observe(i));};
