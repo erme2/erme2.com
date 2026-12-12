@@ -1,0 +1,26 @@
+# Arduino Di Giosia
+
+> Arduino Di Giosia is a software engineer in Nottingham with 20+ years of experience, from hands-on code to leading engineering teams. Looking for the next challenge: a role, a collaboration or consulting.
+
+Arduino Di Giosia is a software engineer based in Nottingham, UK, open to a new role, a collaboration or a consulting engagement. Contact: me@erme2.com.
+
+## Profile
+
+- [Full profile in Markdown](https://erme2.com/index.md): strengths, ways to work together, experience, projects and skills
+- [About](https://erme2.com/about/): the same profile as a plain web page
+- [CV (PDF)](https://erme2.com/cv/arduino-di-giosia.pdf): complete work history
+- [Contact](https://erme2.com/#contact): email, LinkedIn and GitHub
+
+## Projects
+
+- [Omango](https://omango.erme2.com): Native Mac app · experimental · v0.1.7. Native Mac app built in Swift with AI writing the code
+- [Yaup](https://github.com/erme2/Yaup): AI agent workflow tooling
+- [Pane](https://github.com/erme2/Pane): Laravel data-access control plane
+- [Latte](https://github.com/erme2/Latte): React application foundation
+- [erme2.com](https://github.com/erme2/erme2.com): This website, in the open
+
+## Optional
+
+- [GitHub](https://github.com/erme2)
+- [LinkedIn](https://linkedin.com/in/arduinodigiosia)
+- [Privacy](https://erme2.com/privacy/)

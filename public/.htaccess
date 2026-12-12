@@ -1,7 +1,14 @@
 # Theme switcher: erme2.com/?theme=blue|purple|flowchart|board serves that theme at the same address.
 # No parameter (or ?theme=default) shows the default whiteboard theme from /index.html.
+AddType "text/markdown; charset=utf-8" .md
+AddType text/plain .txt
+AddDefaultCharset utf-8
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Agents that ask for Markdown get the homepage as Markdown (smaller and cleaner than the HTML).
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteRule ^(index\.html)?$ /index.md [L]
   RewriteCond %{QUERY_STRING} (^|&)theme=(blue|purple|flowchart|board)(&|$)
   RewriteRule ^(index\.html)?$ /themes/%2/index.html [L]
 </IfModule>
@@ -13,5 +20,10 @@
   </FilesMatch>
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
+    Header append Vary Accept
+  </FilesMatch>
+  # The homepage points agents to its Markdown version and to llms.txt (RFC 8288 Link header).
+  <FilesMatch "^index\.(html|md)$">
+    Header set Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   </FilesMatch>
 </IfModule>

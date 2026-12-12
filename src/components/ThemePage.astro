@@ -17,9 +17,11 @@ const body = raw.match(/<body[^>]*>([\s\S]*)<\/body>/)?.[1] ?? "";
   <head>
     <meta name="robots" content={robots} />
     <Fragment set:html={head} />
+    <link rel="alternate" type="text/markdown" href="/index.md" />
   </head>
   <body id="top">
     <Fragment set:html={body} />
     <script src="../scripts/analytics.ts"></script>
+    <script src="../scripts/webmcp.ts"></script>
   </body>
 </html>

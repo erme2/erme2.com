@@ -84,7 +84,7 @@ h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0 0 .45em;font-weight:600
 h2{font-size:clamp(32px,4.4vw,50px);text-wrap:balance}
 h3{font-size:24px}
 .mono,.ref{font-family:"IBM Plex Mono",ui-monospace,monospace}
-.top{position:sticky;top:0;z-index:20;background:#0f1211ee;border-bottom:1px solid #ffffff1f;backdrop-filter:blur(6px)}
+.top{position:sticky;top:0;z-index:20;--menu-bg:#0f1211;--menu-line:1px solid #ffffff1f;--burger-r:4px;background:#0f1211ee;border-bottom:1px solid #ffffff1f;backdrop-filter:blur(6px)}
 .brand::before{content:"U1";font:500 12px "IBM Plex Mono",monospace;color:var(--bg);background:var(--gold);padding:2px 5px;border-radius:2px}
 .navcv{color:var(--bg);background:var(--gold);padding:8px 14px;border-radius:4px;text-decoration:none;font-weight:600}
 .btn{display:inline-block;padding:12px 18px;border-radius:4px;background:var(--gold);color:#16130b;font-weight:600;text-decoration:none;border:1.5px solid var(--gold)}
@@ -157,7 +157,7 @@ section{padding:clamp(56px,7vw,100px) 0}
 .clinks a{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid #ffffff33;border-radius:6px;color:var(--ink);text-decoration:none;font-weight:500}
 .clinks a::before{content:"";width:12px;height:12px;border-radius:50%;border:3px solid var(--gold)}
 .clinks a:hover{border-color:var(--cy)}.clinks a:hover::before{border-color:var(--cy);background:var(--cy)}
-.foot{padding:24px 0 40px;color:var(--mut);font:13px "IBM Plex Mono",monospace}
+.foot a{color:inherit}.foot{padding:24px 0 40px;color:var(--mut);font:13px "IBM Plex Mono",monospace}
 @media(max-width:760px){.cg{grid-template-columns:1fr}}
 """
 
@@ -209,5 +209,5 @@ def render():
 {contact_links()}
 </div></section>
 </main>
-<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · board rev 2026.12</footer>
+<footer class="foot wrap">{e(o['name'])} · {e(o['location'])} · board rev 2026.12 · {LEGAL}</footer>
 """ + tail()
