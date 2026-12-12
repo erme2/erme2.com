@@ -1,0 +1,47 @@
+schema_version: 1
+id: 2026-10-19-add-verso-project-to-portfolio
+title: Add Verso to the erme2.com project portfolio
+status: proposed
+
+approval:
+  approved: false
+  approver: null
+  approved_at: null
+  approval_commit: null
+
+scope:
+  files:
+    - src/pages/index.astro
+  included:
+    - Add a Verso project card linking to its public GitHub repository and ADR.
+    - Describe Verso as an early-stage WordPress/PHP plugin project with architecture documented and implementation not yet complete.
+    - Keep the existing project-card layout and responsive behavior.
+    - Avoid claims of delivered plugin functionality, Gutenberg blocks, Full Site Editing, or production WordPress experience unsupported by the repository.
+  excluded:
+    - Change the public website deployment or hosting configuration.
+    - Modify the CV, employment history, or claims about prior WordPress work.
+    - Claim implementation or delivery outcomes that Verso has not achieved.
+
+interpretation:
+  ticket: https://github.com/erme2/erme2.com/issues/13
+  goal: Make relevant WordPress/PHP project work visible to readers while clearly distinguishing design-stage work from delivered software.
+
+implementation_steps:
+  - Add a Verso entry to the projects array with an accurate stage label and concise description.
+  - Link to https://github.com/erme2/verso and https://github.com/erme2/verso/blob/main/ADR.md.
+  - Build the Astro site and inspect the project card at desktop and mobile widths.
+
+verification_plan:
+  - npm run build
+  - Browser review of the projects section at desktop and mobile widths.
+
+risks:
+  - An overconfident description could imply that WordPress plugin functionality is already implemented; copy must explicitly identify the early design stage.
+  - The role emphasizes WordPress themes, plugins, Full Site Editing, and Gutenberg blocks; this project currently evidences only early plugin architecture work and must not be presented as proof of those capabilities.
+  - No change will be published or deployed as part of the local implementation pass.
+
+completion:
+  summary: null
+  validation_results: []
+  deviations: []
+  unresolved_risks: []

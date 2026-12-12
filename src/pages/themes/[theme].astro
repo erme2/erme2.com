@@ -1,0 +1,8 @@
+---
+import ThemePage from "../../components/ThemePage.astro";
+export function getStaticPaths() {
+  return ["whiteboard", "blue", "purple", "flowchart", "board"].map((theme) => ({ params: { theme } }));
+}
+const { theme } = Astro.params;
+---
+<ThemePage slug={theme} robots="noindex, follow" />

@@ -1,0 +1,7 @@
+# Theme switcher: erme2.com/?theme=blue|purple|flowchart|board serves that theme at the same address.
+# No parameter (or ?theme=default) shows the default whiteboard theme from /index.html.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{QUERY_STRING} (^|&)theme=(blue|purple|flowchart|board)(&|$)
+  RewriteRule ^(index\.html)?$ /themes/%2/index.html [L]
+</IfModule>

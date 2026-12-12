@@ -1,0 +1,62 @@
+schema_version: 1
+id: 2026-12-11-omango-and-four-design-alternatives
+title: Refresh erme2.com content and create four website design alternatives
+status: approved
+approval:
+  approved: true
+  approver: erme2
+  approved_at: '2026-12-11T09:46:29.882481+00:00'
+  approval_commit: null
+interpretation:
+  goal: Update Arduino Di Giosia's personal website with Omango and four comparable design proposals using design-taste-frontend 2.5.1.
+  audience: Engineering leadership opportunities and consulting/freelance enquiries, as confirmed by the owner.
+scope:
+  files:
+    - src/pages/index.astro
+    - src/content/portfolio.ts
+    - src/components/design/**
+    - src/pages/designs/**
+    - src/styles/designs/**
+    - public/designs/**
+    - docs/design-alternatives.md
+    - plans/2026-12-11-omango-and-four-design-alternatives.yaml
+  included:
+    - Add a featured Omango project with an accurate native macOS photo-export description and repository link.
+    - Correct stale Pane descriptions: one organization per installation, its own database, authentication, maps, authorization and controlled CRUD; remove managed-connections/catalog-discovery claims.
+    - Refresh project and workflow introductions so Omango is represented without implying every project depends on Pane and Latte.
+    - Preserve supported employment dates, career achievements, CV, contact links and existing analytics behavior.
+    - Use one shared content source for the updated homepage and all alternatives where practical.
+    - Create four complete responsive design alternatives with different composition, typography and colour systems rather than palette swaps.
+    - Provide a local comparison index, desktop/mobile preview images and a short rationale for each proposal.
+    - Use the existing portrait/brand image and real project screenshots or repository assets; label any preview-only illustrative UI in documentation.
+    - Apply the skill's actual layout/palette/type/moment dealing workflow and record every result and justified waiver.
+  excluded:
+    - Deploying or publishing, committing or pushing implementation, opening PRs, or selecting the final design for the owner.
+    - Editing AGENTS.md or changing existing unrelated work, including the untracked Verso plan.
+    - Editing the CV or adding unsupported career achievements, availability claims, testimonials, usage figures or project maturity claims.
+    - Creating another hosted Site or migrating away from Astro/Hostinger.
+implementation_steps:
+  - Use the confirmed dual audience: engineering leadership opportunities and consulting/freelance enquiries; develop four distinct visual directions using the same factual content.
+  - Read the required taste-skill references and prepare a sourced fact sheet, copy draft, voice card and four screen plans.
+  - Update the content, preserving current homepage presentation until a final redesign is selected.
+  - Deal and build four independently styled alternatives in the existing Astro project; carry the same factual content through each.
+  - Add a comparison page linking the four alternatives, their rationale and previews.
+  - Build and validate each alternative, fix observed failures, and report any remaining limitations honestly.
+verification_plan:
+  - npm run build
+  - Check built homepage for Omango, corrected Pane copy, working existing contacts/CV links and analytics hooks.
+  - Skill copy-lint, consistency, layout, screenshots and performance scripts against each built alternative.
+  - Inspect screenshots at 1440, 1024, 820, 768 and 390; include the skill gate's 320px overflow/tap/overlap checks.
+  - Verify keyboard navigation, menu state, reduced motion, image rendering and contrast for each alternative.
+  - Run the finish gate separately for all four and record its exact result plus waivers.
+risks:
+  - Existing unstaged AGENTS.md edits and an untracked earlier plan must remain untouched.
+  - Portfolio repository descriptions have drifted; use current implementation/architecture evidence for claims, with product status stated conservatively.
+  - The four alternatives must remain meaningfully different while preserving equal factual content.
+  - The skill's forced section rhythm must accommodate the site's longer career history without clipping or removing essential information.
+  - Local sandbox/browser/network restrictions may require scoped tool approval for the registered checkout or skill checks.
+completion:
+  summary: null
+  validation_results: []
+  deviations: []
+  unresolved_risks: []
