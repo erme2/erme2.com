@@ -1,19 +1,22 @@
-# Builds the five theme documents for the live Astro site (served under /themes/, whiteboard on "/").
+# Builds the theme documents for the live Astro site (served under /themes/; the Christmas edition is on "/",
+# the whiteboard theme is "main").
 # Asset paths become absolute, the proposal-only bits go, and each section gets an analytics hook.
 import os, re, importlib
-import d_whiteboard, d_blueprint, d_flow, d_circuit
+import d_whiteboard, d_blueprint, d_flow, d_circuit, d_xmas
 
 THEMES = {
-    "whiteboard": lambda: d_whiteboard.render(),
+    "main": lambda: d_whiteboard.render(),
+    "xmas": lambda: d_xmas.render(),
     "blue": lambda: d_blueprint.render(),
     "purple": lambda: d_blueprint.render("violet"),
     "flowchart": lambda: d_flow.render(),
     "board": lambda: d_circuit.render(),
 }
-SWITCH = """<script>{const t=new URLSearchParams(location.search).get('theme');const ok=['blue','purple','flowchart','board'];if(t&&ok.includes(t)&&!location.pathname.startsWith('/themes/'))location.replace('/themes/'+t+'/');}</script>"""
+SWITCH = """<script>{const t=new URLSearchParams(location.search).get('theme');const ok=['main','blue','purple','flowchart','board','xmas'];if(t&&ok.includes(t)&&document.documentElement.dataset.siteTheme!==t)location.replace('/themes/'+t+'/');}</script>"""
 
 FONTS = {  # families per theme, and the face to preload (the body text)
-    "whiteboard": (["Figtree", "Caveat"], "Figtree"),
+    "main": (["Figtree", "Caveat"], "Figtree"),
+    "xmas": (["Figtree", "Caveat"], "Figtree"),
     "blue": (["Barlow", "Barlow Condensed"], "Barlow-Regular BarlowCondensed-Bold Barlow-Medium Barlow-SemiBold Barlow-Bold BarlowCondensed-Medium"),
     "purple": (["Barlow", "Barlow Condensed"], "Barlow-Regular BarlowCondensed-Bold Barlow-Medium Barlow-SemiBold Barlow-Bold BarlowCondensed-Medium"),
     "flowchart": (["Space Grotesk", "Inter"], "Inter"),
