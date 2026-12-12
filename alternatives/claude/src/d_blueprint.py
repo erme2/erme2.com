@@ -154,7 +154,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 .offer::before{position:absolute;top:14px;left:20px;width:34px;height:34px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:700 16px "Barlow Condensed",sans-serif;content:"A"}
 .offer.fix::before{content:"B"}.offer.build::before{content:"C"}
 .offer::after{content:"Detail";position:absolute;top:20px;left:64px;font-size:14px;color:#4a5f80}
-.offer .kick{font-weight:600;color:var(--red);margin:-6px 0 8px}
+.offer .kick{font-weight:600;color:#c4302a;margin:-6px 0 8px}
 .offer.lead{box-shadow:8px 8px 0 var(--y)}.offer.fix{box-shadow:8px 8px 0 var(--red)}.offer.build{box-shadow:8px 8px 0 var(--bp)}
 .role{border-top:1.5px solid var(--ink)}.roles{border-bottom:1.5px solid var(--ink)}
 .role .chev{color:var(--bp)}.role[open] .chev{background:var(--y);border-color:var(--y);color:#241638}
@@ -200,7 +200,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 
 
 VIOLET = {"#1a4a8c10": "#3a275612", "#1a4a8c": "#3a2756", "#123a72": "#2a1c40", "#e8f1ff": "#f3ecff", "#f3f6fa": "#f8f5fb",
-    "#10284d": "#2a1a40", "#e5483c": "#ff7a59", "#13213a": "#241638", "#1e56a0": "#4a336f", "#174382": "#3c295c", "#1b4f96": "#45306a",
+    "#10284d": "#2a1a40", "#e5483c": "#ff7a59", "#c4302a": "#b8461f", "#13213a": "#241638", "#1e56a0": "#4a336f", "#174382": "#3c295c", "#1b4f96": "#45306a",
     "#2a64b0": "#56407e", "#4a5f80": "#6a5a82",
     "IDEA    an engineering blueprint sheet": "IDEA    a violet whiteprint, the drawing engineers actually worked from, in the portrait's purple",
     "COLOUR  blueprint blue": "COLOUR  violet from the photo backdrop"}

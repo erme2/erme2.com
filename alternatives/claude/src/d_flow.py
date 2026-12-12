@@ -72,7 +72,7 @@ section{padding:clamp(56px,7vw,100px) 0}
 .hrow{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) auto;gap:24px 40px;align-items:end}
 .hrow>div:first-child{grid-column:1/-1}
 .hero h1{font-size:min(112px,12.5cqi);margin:10px 0 0}
-.status{font-weight:600;color:var(--c);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:4px 14px 4px 12px}
+.status{font-weight:600;color:#c4302a;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:4px 14px 4px 12px}
 .tag{font:500 clamp(20px,2vw,24px)/1.3 "Space Grotesk",sans-serif;margin:0 0 12px}
 .intro{margin:0 0 20px;color:var(--mut)}
 .cta{display:flex;gap:12px;flex-wrap:wrap}

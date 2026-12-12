@@ -12,7 +12,14 @@ type AnalyticsLink = HTMLAnchorElement & {
 
 const scrollDepthThresholds = [25, 50, 75, 100] as const;
 
-if (posthogKey) {
+// PostHog starts once the page has loaded and the browser is idle, so it never competes with first paint.
+const whenIdle = (start: () => void) => {
+  const run = () => ("requestIdleCallback" in window ? window.requestIdleCallback(start, { timeout: 4000 }) : window.setTimeout(start, 1500));
+  if (document.readyState === "complete") run();
+  else window.addEventListener("load", run, { once: true });
+};
+
+if (posthogKey) whenIdle(() => {
   const currentPath = window.location.pathname;
   const capturedSessionEvents = new Set<string>();
   const captureOncePerSession = (
@@ -97,6 +104,9 @@ if (posthogKey) {
     defaults: "2026-05-30",
     person_profiles: "identified_only",
     autocapture: false,
+    disable_surveys: true,
+    capture_dead_clicks: false,
+    capture_performance: false,
     capture_pageview: false,
     capture_pageleave: false,
     session_recording: {
@@ -135,4 +145,4 @@ if (posthogKey) {
   trackSectionViews();
   trackScrollDepth();
   window.addEventListener("scroll", trackScrollDepth, { passive: true });
-}
+});
