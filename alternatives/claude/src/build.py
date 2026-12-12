@@ -1,5 +1,5 @@
 import sys, os, importlib
-names = sys.argv[1:] or ["blueprint","flow","circuit","whiteboard"]
+names = sys.argv[1:] or ["blueprint","flow","circuit","whiteboard","xmas"]
 for n in names:
     m = importlib.import_module("d_"+n)
     os.makedirs(f"out/{n}", exist_ok=True)
