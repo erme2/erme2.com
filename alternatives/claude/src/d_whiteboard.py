@@ -170,9 +170,44 @@ section{padding:clamp(56px,7vw,100px) 0}
 """
 
 
+# Polish layer (plans/2026-12-15-unslop-main-theme.yaml), on top of CSS. The Christmas edition gets it too.
+POLISH = """
+body{background:var(--bg)}
+h1,h2,h3{font-weight:600}
+h3{letter-spacing:0}
+.brand::before,.proj::before{box-shadow:none}
+.top{background:var(--bg);backdrop-filter:none}
+.navcv,.btn{border-radius:8px;font-weight:500}
+.navcv{padding:8px 16px}
+.btn{padding:12px 16px;transition:background-color .15s,border-color .15s}
+.btn:hover{transform:none;background:#17399c;border-color:#17399c}
+.btn.alt:hover{background:var(--sy);border-color:var(--ink)}
+.figs li,.proj{border-radius:12px}
+.board,.omango,.contact .wrap{border-radius:16px}
+.om-shot img{border-radius:12px}
+.figs li{padding:16px}
+.offer{padding:28px 24px 24px}
+.projs{gap:24px}
+.proj{padding:28px 20px 16px}
+.role{padding:24px 0 24px 40px}
+.steps{gap:12px 32px}
+.foot{padding-bottom:48px}
+.status{font:600 18px/1.2 Figtree,system-ui,sans-serif;color:var(--bl)}
+.role .meta{font:500 15px/1.4 Figtree,system-ui,sans-serif;color:var(--mut)}
+.proj .lab{font:600 15px/1.3 Figtree,system-ui,sans-serif}
+.steps li{font:600 16px/1.2 Figtree,system-ui,sans-serif}
+.steps li:nth-child(3),.steps li:nth-child(6){border-color:var(--ink);color:var(--ink)}
+.skills dt{font:600 18px/1.2 Figtree,system-ui,sans-serif}
+.contact h2{font:600 clamp(40px,6vw,64px)/1.05 Figtree,system-ui,sans-serif;color:var(--ink)}
+.figs li:nth-child(2) b,.figs li:nth-child(3) b{color:var(--bl)}
+.role:nth-child(2)::after,.role:nth-child(3)::after{border-color:var(--bl)}
+.omango::before{content:"new";font-size:24px;color:var(--bl)}
+"""
+
+
 def render():
     o = C
-    return head("family=Caveat:wght@600;700&family=Figtree:wght@400;600;700;800", CSS, "whiteboard sketch") + f"""<body id="top">
+    return head("family=Caveat:wght@600;700&family=Figtree:wght@400;600;700;800", CSS + POLISH, "whiteboard sketch") + f"""<body id="top">
 {nav()}
 <main id="main">
 <section class="hero"><div class="wrap">
@@ -182,7 +217,7 @@ def render():
 <h1>{e(o['name'])}</h1>
 <p class="tag">{e(o['role'])}. {e(o['tagline'])}</p>
 <p class="intro">{e(o['intro'])}</p>
-<div class="cta">{email('Email me', 'Hero email', 'btn')}{cv('Download CV', 'Hero CV', 'btn alt')}{li('LinkedIn', 'Hero LinkedIn', 'btn alt')}</div>
+<div class="cta">{email('Email me', 'Hero email', 'btn')}{cv('Download CV', 'Hero CV', 'btn alt')}</div>
 </div>
 <div class="board">{sketch_svg()}
 <figure class="tape"><img src="{A}/portrait.png" width="300" height="300" alt="Portrait of Arduino Di Giosia, deliberately rotated 90 degrees"><figcaption class="vh">{e(o['photo_note'])}</figcaption></figure>
@@ -217,7 +252,7 @@ def render():
 </div></section>
 
 <section id="contact" class="contact" style="padding-top:0"><div class="wrap cg">
-<div><h2>Let's sketch it together →</h2><p class="sub">Role, collaboration or consulting. Bring the problem; I will bring a marker.</p></div>
+<div><h2>Get in touch</h2><p class="sub">Role, collaboration or consulting. Bring the problem; I will bring a marker.</p></div>
 {contact_links()}
 </div></section>
 </main>
