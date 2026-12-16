@@ -25,9 +25,8 @@ background-size:380px 320px;filter:drop-shadow(0 0 1px #9aa7b8);animation:snow 2
 .sk .pine{stroke:var(--gr);stroke-width:3}.sk .gold{stroke:var(--gold);stroke-width:3}
 .sk circle.bauble{stroke:none}.sk text.gold{fill:var(--gold)}
 .offer{background:var(--sy)}.offer.fix{background:var(--sp)}.offer.build{background:var(--sb)}
-.omango::before{content:"new for Xmas!"}
+.omango::before{content:"new for Xmas"}
 .proj:nth-child(4)::before{background:var(--gold)}
-.figs li:first-child b{color:var(--red)}.figs li:nth-child(2) b{color:var(--gr)}.figs li:nth-child(3) b{color:#9c6f00}
 .xmas-note{font:700 26px/1.1 Caveat,cursive;color:var(--red);margin:0 0 4px}
 @media(prefers-reduced-motion:reduce){.snow{display:none}.lights circle{animation:none}}
 """
@@ -74,7 +73,7 @@ def render():
     # tree in the sketch, hat on the photo
     html = html.replace('</svg>\n<figure class="tape">', tree_svg() + '</svg>\n<figure class="tape">', 1)
     html = html.replace('<figure class="tape">', '<figure class="tape">' + HAT, 1)
-    html = html.replace('<p class="status">', '<p class="xmas-note">Merry Christmas! 🎄</p>\n<p class="status">', 1)
-    html = html.replace("Let's sketch it together →", "Let's sketch 2027 together →", 1)
+    html = html.replace('<p class="status">', '<p class="xmas-note">Merry Christmas</p>\n<p class="status">', 1)
+    html = html.replace("<h2>Get in touch</h2>", "<h2>Get in touch about 2027</h2>", 1)
     html = html.replace("· drawn in the open on GitHub ·", "· drawn in the open on GitHub · Merry Christmas and a happy 2027 ·", 1)
     return html
